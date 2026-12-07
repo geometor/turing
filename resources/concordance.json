@@ -1,0 +1,138 @@
+{
+  "catalog": "turing",
+  "sister_repositories": [
+    "haeckel",
+    "thompson",
+    "phyllotaxis",
+    "trees",
+    "wildberger",
+    "polyhedra",
+    "euclid"
+  ],
+  "mappings": [
+    {
+      "entry_id": "TURING-01",
+      "topic": "Two-cell diffusion-driven instability and exact rational eigenbasis",
+      "links": [
+        {
+          "repo": "thompson",
+          "relation": "Dynamic chemical symmetry breaking complementing Thompson's physical equilibrium mechanics (On Growth and Form)."
+        },
+        {
+          "repo": "wildberger",
+          "relation": "Purely rational quadratic discriminants and critical ratio r_c = (7/5)^2 free of transcendental approximation."
+        }
+      ]
+    },
+    {
+      "entry_id": "TURING-02",
+      "topic": "N = 20 discrete ring spectrum and golden-field spreads",
+      "links": [
+        {
+          "repo": "wildberger",
+          "relation": "Discrete Laplacian eigenvalue U_s = 4 * spread(pi*s/N) expressed directly via Rational Trigonometry spread polynomials."
+        },
+        {
+          "repo": "euclid",
+          "relation": "Regular pentagon/decagon ratios in Q(phi) (Elements Book IV and Book XIII) govern every even mode U_{2k} on the 20-cell ring."
+        }
+      ]
+    },
+    {
+      "entry_id": "TURING-03",
+      "topic": "Six linear instability regimes (a)-(f)",
+      "links": [
+        {
+          "repo": "haeckel",
+          "relation": "Stationary finite-wavelength regime (d) generates periodic pore whorls and radial tentacle counts documented in Kunstformen der Natur."
+        },
+        {
+          "repo": "thompson",
+          "relation": "Classifies oscillatory travelling waves (f) and stationary periodic patterns (d) alongside biological scaling laws."
+        }
+      ]
+    },
+    {
+      "entry_id": "TURING-04",
+      "topic": "SL(2, Z) parastichy transition matrices and Stern-Brocot tree",
+      "links": [
+        {
+          "repo": "trees",
+          "relation": "Unimodular generators L and R are structurally identical to left/right branch steps in the Stern-Brocot and Farey trees."
+        },
+        {
+          "repo": "phyllotaxis",
+          "relation": "Fibonacci Q-matrix parastichy pairs (F_k, F_{k+1}) and divergence convergents F_{k-1}/F_{k+1} -> phi^{-2}."
+        }
+      ]
+    },
+    {
+      "entry_id": "TURING-05",
+      "topic": "Critical-circle triple-wave resonance and hexagonal lattices",
+      "links": [
+        {
+          "repo": "phyllotaxis",
+          "relation": "Quadratic wavevector closure k_1 + k_2 + k_3 = 0 enforces Fibonacci parastichy transitions (m, n) -> (n, m+n)."
+        },
+        {
+          "repo": "wildberger",
+          "relation": "Equilateral resonance triangle characterized by exact rational spread s = 3/4 and equal wavevector quadrance |k_j|^2 = k_c^2."
+        }
+      ]
+    },
+    {
+      "entry_id": "TURING-06",
+      "topic": "Spherical gastrulation (l=1, 2) and tetrahedral/octahedral harmonics (l=3, 4)",
+      "links": [
+        {
+          "repo": "haeckel",
+          "relation": "Maps l = 1, 2 to Haeckel's Gastraea and Monaxonia, l = 3 (T_d) to Callimitra carolotae (Tafel 31), and l = 4 (O_h) to Circoporus octahedrus (Challenger Pl. 117)."
+        },
+        {
+          "repo": "polyhedra",
+          "relation": "Exact symbolic tetrahedron and octahedron cages rendered via geometor.polyhedra.vacuate and render_solid_svg."
+        },
+        {
+          "repo": "euclid",
+          "relation": "Tetrahedral and octahedral circumsphere constructions in Elements Book XIII."
+        }
+      ]
+    },
+    {
+      "entry_id": "TURING-07",
+      "topic": "Unique l = 6 icosahedral spherical harmonic H_6 over Q(phi)",
+      "links": [
+        {
+          "repo": "haeckel",
+          "relation": "Derives Ernst Haeckel's Circogonia icosahedra (Kunstformen Tafel 1) and Circorrhegma dodecahedra (Challenger Pl. 117) directly from spherical reaction-diffusion."
+        },
+        {
+          "repo": "polyhedra",
+          "relation": "Constructed from the six exact icosahedral vertex axes (0, +/-1, +/-phi) and visualized via vacuate(build_catalog_solid('icosahedron'))."
+        },
+        {
+          "repo": "thompson",
+          "relation": "Extends Thompson's Chapter IX radiolarian mechanics with an active chemical-harmonic mechanism achieving exact I_h symmetry."
+        },
+        {
+          "repo": "euclid",
+          "relation": "Icosahedron inscribed in the sphere over Q(phi) (Elements Book XIII, Proposition 16)."
+        }
+      ]
+    },
+    {
+      "entry_id": "TURING-08",
+      "topic": "Ferranti Mark I numerical morphogenesis and empirical sunflower phyllotaxis",
+      "links": [
+        {
+          "repo": "phyllotaxis",
+          "relation": "Bridges Turing's Manchester computer programs (1951–1954) to modern empirical Fibonacci/Lucas parastichy census data (Swinton & Ochu 2016)."
+        },
+        {
+          "repo": "trees",
+          "relation": "Classifies both canonical Fibonacci and anomalous Lucas/secondary parastichy transitions along rational tree paths."
+        }
+      ]
+    }
+  ]
+}

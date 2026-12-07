@@ -1,0 +1,94 @@
+{
+  "catalog": "turing",
+  "title": "Morphogenesis and Phyllotaxis",
+  "author": "Alan Mathison Turing",
+  "copyright_policy": "100% original mathematical synthesis and exact SymPy verification; zero verbatim quotes, copied prose, or scanned pages from copyrighted 1952-1992 sources.",
+  "entries": [
+    {
+      "id": "TURING-01",
+      "slug": "01_two_cell_instability",
+      "chapter": "I",
+      "title": "Two-Cell Diffusion-Driven Instability",
+      "source_locus": "Turing (1952) § 4 — Phil. Trans. R. Soc. Lond. B 237, pp. 42–45 (DOI: 10.1098/rstb.1952.0012)",
+      "field": "Q",
+      "validator": "geometor.turing.morphogenesis.verify_turing_two_cell_example",
+      "figure": "turing_two_cell_eigenmodes.svg",
+      "status": "verified"
+    },
+    {
+      "id": "TURING-02",
+      "slug": "02_ring_spread_spectrum",
+      "chapter": "II",
+      "title": "Discrete Ring Spectrum and Golden Spreads",
+      "source_locus": "Turing (1952) §§ 6 & 10 — N = 20 Cell Ring (DOI: 10.1098/rstb.1952.0012)",
+      "field": "Q(phi, sqrt(phi+2))",
+      "validator": "geometor.turing.morphogenesis.twenty_cell_ring_spectrum",
+      "figure": "turing_ring_20_spectrum.svg",
+      "status": "verified"
+    },
+    {
+      "id": "TURING-03",
+      "slug": "03_six_dynamical_regimes",
+      "chapter": "III",
+      "title": "Six Asymptotic Dynamical Regimes",
+      "source_locus": "Turing (1952) §§ 7–9 — Cases (a)–(f) (DOI: 10.1098/rstb.1952.0012)",
+      "field": "Q",
+      "validator": "geometor.turing.morphogenesis.get_six_turing_regimes",
+      "status": "verified"
+    },
+    {
+      "id": "TURING-04",
+      "slug": "04_parastichy_matrices",
+      "chapter": "IV",
+      "title": "Unimodular Parastichy Matrices and Stern-Brocot Equivalence",
+      "source_locus": "Turing MSS AMT/C/25 — Morphogen Theory of Phyllotaxis, Part I (King's College Archive)",
+      "field": "Q(phi)",
+      "validator": "geometor.turing.phyllotaxis_lattice.prove_stern_brocot_isomorphism",
+      "figure": "turing_parastichy_lattice.svg",
+      "status": "verified"
+    },
+    {
+      "id": "TURING-05",
+      "slug": "05_triple_wave_resonance",
+      "chapter": "V",
+      "title": "Critical-Circle Triple-Wave Resonance",
+      "source_locus": "Turing MSS AMT/C/26 & AMT/C/24 — Phyllotaxis Part II & Outline of the Development of the Daisy",
+      "field": "Q(sqrt(3))",
+      "validator": "geometor.turing.phyllotaxis_lattice.prove_triple_wave_resonance",
+      "figure": "turing_parastichy_lattice.svg",
+      "status": "verified"
+    },
+    {
+      "id": "TURING-06",
+      "slug": "06_spherical_gastrulation",
+      "chapter": "VI",
+      "title": "Spherical Gastrulation and Lower Platonic Harmonics",
+      "source_locus": "Turing (1952) § 12 & Richards (1954) — Harmonics l = 1, 2, 3, 4 on S^2",
+      "field": "Q",
+      "validator": "geometor.turing.spherical_modes.get_platonic_harmonic_catalog",
+      "figure": "turing_octahedral_mode.svg",
+      "status": "verified"
+    },
+    {
+      "id": "TURING-07",
+      "slug": "07_icosahedral_radiolaria",
+      "chapter": "VII",
+      "title": "Icosahedral Spherical Harmonic and Radiolarian Morphogenesis",
+      "source_locus": "Turing & Richards (1954) — AMT/C/27 & Manchester M.Sc. Thesis (l = 6, I_h over Q(phi))",
+      "field": "Q(phi)",
+      "validator": "geometor.turing.spherical_modes.icosahedral_harmonic_l6",
+      "figure": "turing_spherical_harmonics.svg",
+      "status": "verified"
+    },
+    {
+      "id": "TURING-08",
+      "slug": "08_ferranti_computation",
+      "chapter": "VIII",
+      "title": "Ferranti Mark I Nonlinear Computation and Modern Verification",
+      "source_locus": "Turing (1952) § 10 & MSS AMT/B/22, AMT/C/24–28, AMT/K/3 (Manchester 1951–1954)",
+      "field": "Q(phi)",
+      "validator": "geometor.turing.morphogenesis.ring_dispersion_eigenvalues",
+      "status": "verified"
+    }
+  ]
+}

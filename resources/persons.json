@@ -1,0 +1,84 @@
+{
+  "persons": [
+    {
+      "id": "turing",
+      "name": "Alan Mathison Turing",
+      "dates": "1912–1954",
+      "role": "British Mathematician, Logician, Cryptanalyst & Theoretical Morphologist",
+      "affiliation": "King's College, Cambridge; University of Manchester",
+      "summary": "Founded mathematical morphogenesis with his 1952 Royal Society memoir on reaction-diffusion instabilities and authored unfinished Manchester manuscripts on SL(2, Z) phyllotaxis lattices, spherical harmonics, and Ferranti Mark I biological simulations."
+    },
+    {
+      "id": "richards",
+      "name": "Bernard Richards",
+      "dates": "1931–2024",
+      "role": "British Mathematician & Computing Pioneer",
+      "affiliation": "University of Manchester",
+      "summary": "Turing's final graduate student, whose 1954 Manchester M.Sc. thesis 'The Morphogenesis of Radiolaria' used the Ferranti Mark I computer to compute l = 2, 4, 6 spherical harmonic patterns matching Ernst Haeckel's polyhedral Challenger Radiolaria."
+    },
+    {
+      "id": "wardlaw",
+      "name": "Claude Wilson Wardlaw",
+      "dates": "1901–1985",
+      "role": "Scottish Botanist & Plant Morphologist",
+      "affiliation": "University of Manchester",
+      "summary": "Professor of Cryptogamic Botany at Manchester who collaborated closely with Turing on shoot apical meristems, fern and daisy primordia initiation, and biological validation of the morphogen theory of phyllotaxis."
+    },
+    {
+      "id": "thompson",
+      "name": "Sir D'Arcy Wentworth Thompson",
+      "dates": "1860–1948",
+      "role": "Scottish Mathematical Biologist & Classical Scholar",
+      "affiliation": "University of St Andrews",
+      "summary": "Author of On Growth and Form (1917, 1942), which inspired Turing's late biological turn by framing phyllotaxis, cell membranes, and Haeckel's Radiolaria in quantitative geometric and physical terms."
+    },
+    {
+      "id": "haeckel",
+      "name": "Ernst Heinrich Philipp August Haeckel",
+      "dates": "1834–1919",
+      "role": "German Zoologist, Morphologist & Scientific Artist",
+      "affiliation": "University of Jena",
+      "summary": "Documented the tetrahedral, octahedral, icosahedral, and dodecahedral marine Radiolaria (Callimitra, Circoporus, Circogonia, Circorrhegma) in the 1887 Challenger Report and Kunstformen der Natur (1899–1904) that Turing and Richards modeled via spherical harmonics."
+    },
+    {
+      "id": "church",
+      "name": "Arthur Harry Church",
+      "dates": "1865–1937",
+      "role": "British Botanist & Morphological Theorist",
+      "affiliation": "University of Oxford",
+      "summary": "Author of On the Relation of Phyllotaxis to Mechanical Laws (1904), whose careful orthogonal parastichy diagrams and botanical counts served as an essential empirical reference for Turing's phyllotaxis theory."
+    },
+    {
+      "id": "bravais",
+      "name": "Auguste Bravais & Louis Bravais",
+      "dates": "1811–1863 & 1801–1843",
+      "role": "French Crystallographer-Physicist and Botanist Brothers",
+      "affiliation": "École Polytechnique, Paris",
+      "summary": "Co-authored the foundational 1837 memoir on cylindrical spiral leaf lattices, introducing the divergence angle and lattice representation later recast by Turing via unimodular SL(2, Z) transformations and reciprocal wavevectors."
+    },
+    {
+      "id": "tait",
+      "name": "Peter Guthrie Tait",
+      "dates": "1831–1901",
+      "role": "Scottish Mathematical Physicist",
+      "affiliation": "University of Edinburgh",
+      "summary": "Analyzed cylindrical phyllotaxis through continued fractions and periodic lattice geometry (1872), anticipating the discrete number-theoretic structure formalized in Turing's Part I matrix treatise."
+    },
+    {
+      "id": "gandy",
+      "name": "Robin Oliver Gandy",
+      "dates": "1919–1995",
+      "role": "British Mathematical Logician & Literary Executor",
+      "affiliation": "University of Manchester; University of Oxford",
+      "summary": "Turing's doctoral student, close collaborator, and mathematical executor who preserved the Manchester morphogenesis manuscripts and deposited them in the King's College Archive, Cambridge."
+    },
+    {
+      "id": "saunders",
+      "name": "Peter Timothy Saunders",
+      "dates": "b. 1936",
+      "role": "British Applied Mathematician & Theoretical Biologist",
+      "affiliation": "King's College London",
+      "summary": "Edited the Morphogenesis volume of the Collected Works of A. M. Turing (1992), reconstructing and annotating the posthumous phyllotaxis manuscripts, Bernard Richards's Part III summary, and Outline of the Development of the Daisy."
+    }
+  ]
+}

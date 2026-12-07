@@ -1,0 +1,72 @@
+{
+  "citations": [
+    {
+      "id": "turing-1952",
+      "author": "Alan Mathison Turing",
+      "year": "1952",
+      "title": "The Chemical Basis of Morphogenesis",
+      "venue": "Philosophical Transactions of the Royal Society of London, Series B, Biological Sciences, Vol. 237, No. 641, pp. 37–72 (14 August 1952)",
+      "doi": "10.1098/rstb.1952.0012",
+      "url": "https://doi.org/10.1098/rstb.1952.0012",
+      "rights_note": "Under copyright (US URAA through 2047); referenced strictly via original symbolic derivations and external DOI."
+    },
+    {
+      "id": "turing-archive-kings",
+      "author": "Alan Mathison Turing",
+      "year": "1951–1954",
+      "title": "The Turing Digital Archive — Morphogenesis & Phyllotaxis Manuscripts (AMT/B/22, AMT/C/24–28, AMT/K/3)",
+      "venue": "Archive Centre, King's College, Cambridge",
+      "url": "https://turingarchive.kings.cam.ac.uk/",
+      "rights_note": "Unpublished manuscripts under copyright through 2039; cataloged strictly via bibliographic pointers and independent mathematical reconstruction."
+    },
+    {
+      "id": "richards-1954",
+      "author": "Bernard Richards",
+      "year": "1954",
+      "title": "The Morphogenesis of Radiolaria",
+      "venue": "M.Sc. Thesis, Department of Mathematics, University of Manchester (supervised by A. M. Turing)",
+      "rights_note": "Author d. 2024 (copyright through 2094); referenced via independent exact spherical-harmonic construction."
+    },
+    {
+      "id": "saunders-1992",
+      "author": "P. T. Saunders (ed.)",
+      "year": "1992",
+      "title": "Collected Works of A. M. Turing: Morphogenesis",
+      "venue": "North-Holland / Elsevier Science Publishers, Amsterdam",
+      "rights_note": "Modern critical edition under copyright; cited for editorial bibliography only with zero quoted text."
+    },
+    {
+      "id": "thompson-1917",
+      "author": "D'Arcy Wentworth Thompson",
+      "year": "1917",
+      "title": "On Growth and Form",
+      "venue": "Cambridge University Press, Cambridge (2nd ed. 1942)",
+      "repository": "geometor/thompson"
+    },
+    {
+      "id": "haeckel-1887",
+      "author": "Ernst Haeckel",
+      "year": "1887",
+      "title": "Report on the Radiolaria Collected by H.M.S. Challenger during the Years 1873–1876",
+      "venue": "Zoology Vol. XVIII, Parts 1–2 & Atlas (140 Plates, incl. Pl. 63 Callimitra and Pl. 117 Circoporidae), H.M. Stationery Office, London",
+      "repository": "geometor/haeckel"
+    },
+    {
+      "id": "haeckel-1899",
+      "author": "Ernst Haeckel",
+      "year": "1899–1904",
+      "title": "Kunstformen der Natur (100 Plates & 1904 Supplement-Heft)",
+      "venue": "Bibliographisches Institut, Leipzig und Wien (Tafel 1 Phaeodaria, Tafel 31 Cyrtoidea)",
+      "repository": "geometor/haeckel"
+    },
+    {
+      "id": "swinton-ochu-2016",
+      "author": "Jonathan Swinton, Erinma Ochu & The MSI Turing's Sunflowers Consortium",
+      "year": "2016",
+      "title": "Novel Fibonacci and non-Fibonacci structure in the sunflower: results of a citizen science experiment",
+      "venue": "Royal Society Open Science, Vol. 3, 160091",
+      "doi": "10.1098/rsos.160091",
+      "url": "https://doi.org/10.1098/rsos.160091"
+    }
+  ]
+}
