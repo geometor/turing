@@ -1,0 +1,550 @@
+
+
+<!DOCTYPE html>
+<html lang="en" data-content_root="../../">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Spherical Gastrulation and Lower Platonic Harmonics — Morphogenesis and Phyllotaxis • GEOMETOR</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <link rel="canonical" href="https://geometor.github.io/turing/catalog/06_spherical_gastrulation/" />
+  <meta name="description" content="On a spherical shell of radius R, the Laplace–Beltrami operator diagonalizes in exact homogeneous harmonic polynomials H_ℓ(x, y, z) with eigenvalue -ℓ(ℓ + 1)/R² and multiplicity 2ℓ + 1. Degree…" />
+  <meta property="og:site_name" content="GEOMETOR" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Spherical Gastrulation and Lower Platonic Harmonics — Morphogenesis and Phyllotaxis • GEOMETOR" />
+  <meta property="og:description" content="On a spherical shell of radius R, the Laplace–Beltrami operator diagonalizes in exact homogeneous harmonic polynomials H_ℓ(x, y, z) with eigenvalue -ℓ(ℓ + 1)/R² and multiplicity 2ℓ + 1. Degree…" />
+  <meta property="og:url" content="https://geometor.github.io/turing/catalog/06_spherical_gastrulation/" />
+  <meta property="og:image" content="https://geometor.github.io/turing/_static/logo.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta property="og:image:alt" content="Morphogenesis and Phyllotaxis — GEOMETOR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Spherical Gastrulation and Lower Platonic Harmonics — Morphogenesis and Phyllotaxis • GEOMETOR" />
+  <meta name="twitter:description" content="On a spherical shell of radius R, the Laplace–Beltrami operator diagonalizes in exact homogeneous harmonic polynomials H_ℓ(x, y, z) with eigenvalue -ℓ(ℓ + 1)/R² and multiplicity 2ℓ + 1. Degree…" />
+  <meta name="twitter:image" content="https://geometor.github.io/turing/_static/logo.png" />
+  <meta name="twitter:image:alt" content="Morphogenesis and Phyllotaxis — GEOMETOR" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=ea5fcf70" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/styles.css?v=b4642a73" />
+  <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css?v=4ae1632d" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/geometor-svg.css?v=3b7c6bb1" />
+  <link rel="stylesheet" href="../../_static/css/print.css" type="text/css" media="print" />
+  <link rel="icon" href="../../_static/favicon.ico" />
+</head>
+
+<body class="is-book-page book-theme-classical-serif">
+  <header>
+    <div class="logo">
+      <a href="../../index.html" title="Home">
+        <img src="../../_static/logo.png" class="logo" alt="GEOMETOR turing"/>
+        <div class="org-repo">
+          <span class="org">GEOMETOR</span>
+          <span class="sep" aria-hidden="true">&bull;</span>
+          <span class="repo">turing</span>
+        </div>
+      </a>
+    </div>
+    <nav aria-label="Header">
+      <input type="checkbox" id="nav-Header-toggle" >
+      <label for="nav-Header-toggle" >Header</label>
+      <ul>
+        <li>
+          <a href="../index.html" class="is-active" aria-selected="true" >Morphogenesis and Phyllotaxis</a>
+        </li>
+        <li>
+          <a href="../../persons.html"  >People</a>
+        </li>
+        <li>
+          <a href="../../bibliography.html"  >Bibliography</a>
+        </li>
+        <li>
+          <a href="../../about/index.html"  >About</a>
+        </li>
+        <li>
+          <a href="../../sources/index.html"  >Sources</a>
+        </li>
+        <li>
+          <a href="../../usage/index.html"  >Usage</a>
+        </li>
+        <li>
+          <a href="../../demos/index.html"  >Demos</a>
+        </li>
+        <li>
+          <a href="../../log/index.html"  >Log</a>
+        </li>
+        <li>
+          <a href="../../modules/index.html"  >Modules</a>
+        </li>
+      </ul>
+    </nav>
+    <div class="motto"></div>
+  </header>
+  <main class="book-main">
+    <article class="book-layout book-reading-pane" data-pagename="catalog/06_spherical_gastrulation/index" data-outline-src="../outline-data.js" data-outline-url="../outline.html">
+      <header class="book-header">
+        <div class="book-header-bar">
+          <nav class="book-breadcrumbs" aria-label="Breadcrumb">
+            <a class="book-section-home-link" href="../index.html">Morphogenesis and Phyllotaxis</a>
+            <span class="book-crumb-sep" aria-hidden="true">/</span>
+            <span class="book-crumb-current" aria-current="page">VI. Spherical Gastrulation</span>
+          </nav>
+        </div>
+        <div class="book-header-nav">
+          <div class="book-nav-prev">
+            <a class="book-nav-btn" href="../05_triple_wave_resonance/index.html" title="Critical-Circle Triple-Wave Resonance">&larr; <span class="nav-label">Prev</span></a>
+          </div>
+          <div class="book-nav-center">
+            <div class="book-nav-center-row">
+              <a class="book-outline-trigger" href="../outline.html" data-outline-toggle aria-expanded="false" aria-controls="book-outline-drawer" title="View full book outline">Outline</a>
+            </div>
+          </div>
+          <div class="book-nav-next">
+            <a class="book-nav-btn" href="../07_icosahedral_radiolaria/index.html" title="Icosahedral Spherical Harmonic and Radiolarian Morphogenesis"><span class="nav-label">Next</span> &rarr;</a>
+          </div>
+        </div>
+      </header>
+      <div class="content body book-content folio-book-page" role="main">
+        <section class="level-1" id="spherical-gastrulation-and-lower-platonic-harmonics">
+        <span id="turing-06"></span><h1>Spherical Gastrulation and Lower Platonic Harmonics<a class="headerlink" href="#spherical-gastrulation-and-lower-platonic-harmonics" title="Link to this heading">¶</a></h1>
+        <div class="enunciation">On a spherical shell of radius R, the Laplace–Beltrami operator diagonalizes in exact
+        homogeneous harmonic polynomials H_ℓ(x, y, z) with eigenvalue -ℓ(ℓ + 1)/R² and
+        multiplicity 2ℓ + 1. Degree ℓ = 1 breaks spherical symmetry along a unique gastrulation
+        axis (C_∞v); ℓ = 2 produces bipolar axial elongation (D_∞h); ℓ = 3 yields the unique
+        tetrahedral mode xyz (T_d); and ℓ = 4 yields the unique octahedral mode
+        x⁴ + y⁴ + z⁴ − 3(x²y² + y²z² + z²x²) (O_h).</div>
+        <figure class="photon-picture photon-svg">
+            <svg class="euclid-graphic" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 480" width="540" height="480" data-graphic-id="turing-octahedral-l4" data-svg-scope="s-b1c5fa24">
+          <style>
+            svg[data-svg-scope="s-b1c5fa24"] { font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif }
+            svg[data-svg-scope="s-b1c5fa24"] .poly-stroke { stroke: #2b2116; stroke-linejoin: round; stroke-linecap: round }
+            svg[data-svg-scope="s-b1c5fa24"] .poly-hidden { stroke: #94a3b8; stroke-dasharray: 3 3; stroke-width: 1.0; opacity: 0.5; fill: none }
+            svg[data-svg-scope="s-b1c5fa24"] .poly-gold { fill: #f59e0b; fill-opacity: 0.30; stroke: #b45309; stroke-width: 2.5; stroke-linejoin: round }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-b1c5fa24"] .poly-stroke { stroke: #e8dec8 }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-b1c5fa24"] .poly-hidden { stroke: #64748b; opacity: 0.6 }
+            svg[data-svg-scope="s-b1c5fa24"] html[data-theme="dark"] .poly-stroke { stroke: #e8dec8 }
+            svg[data-svg-scope="s-b1c5fa24"] html[data-theme="dark"] .poly-hidden { stroke: #64748b; opacity: 0.6 }
+          </style>
+          <defs />
+          <g id="hidden-edges">
+            <line x1="440.84" y1="293.38" x2="339.53" y2="198.14" class="poly-hidden" />
+            <line x1="339.53" y1="198.14" x2="341.20" y2="192.81" class="poly-hidden" />
+            <line x1="440.84" y1="293.38" x2="400.00" y2="247.03" class="poly-hidden" />
+            <line x1="339.53" y1="198.14" x2="254.77" y2="57.60" class="poly-hidden" />
+            <line x1="254.77" y1="57.60" x2="292.06" y2="110.19" class="poly-hidden" />
+            <line x1="400.00" y1="247.03" x2="292.06" y2="110.19" class="poly-hidden" />
+            <line x1="400.77" y1="284.72" x2="351.13" y2="262.80" class="poly-hidden" />
+            <line x1="254.77" y1="99.10" x2="262.97" y2="150.36" class="poly-hidden" />
+            <line x1="165.45" y1="311.09" x2="254.77" y2="99.10" class="poly-hidden" />
+            <line x1="165.45" y1="311.09" x2="210.69" y2="277.58" class="poly-hidden" />
+            <line x1="400.77" y1="284.72" x2="165.45" y2="311.09" class="poly-hidden" />
+            <line x1="400.77" y1="284.72" x2="349.55" y2="303.87" class="poly-hidden" />
+            <line x1="349.55" y1="303.87" x2="211.44" y2="319.81" class="poly-hidden" />
+            <line x1="165.45" y1="311.09" x2="211.44" y2="319.81" class="poly-hidden" />
+            <line x1="254.77" y1="390.39" x2="262.29" y2="368.40" class="poly-hidden" />
+            <line x1="254.77" y1="422.40" x2="288.35" y2="375.12" class="poly-hidden" />
+            <line x1="397.11" y1="297.30" x2="288.35" y2="375.12" class="poly-hidden" />
+            <line x1="440.84" y1="293.38" x2="397.11" y2="297.30" class="poly-hidden" />
+            <line x1="397.11" y1="297.30" x2="367.82" y2="288.21" class="poly-hidden" />
+            <line x1="339.53" y1="198.14" x2="254.77" y2="422.40" class="poly-hidden" />
+            <line x1="339.53" y1="198.14" x2="339.70" y2="237.41" class="poly-hidden" />
+            <line x1="397.11" y1="297.30" x2="339.70" y2="237.41" class="poly-hidden" />
+            <line x1="254.77" y1="57.60" x2="245.02" y2="103.68" class="poly-hidden" />
+            <line x1="151.42" y1="197.82" x2="245.02" y2="103.68" class="poly-hidden" />
+            <line x1="99.16" y1="219.48" x2="151.42" y2="197.82" class="poly-hidden" />
+            <line x1="245.02" y1="103.68" x2="247.00" y2="134.07" class="poly-hidden" />
+            <line x1="339.53" y1="198.14" x2="298.84" y2="185.33" class="poly-hidden" />
+            <line x1="245.02" y1="103.68" x2="298.84" y2="185.33" class="poly-hidden" />
+            <line x1="99.16" y1="219.48" x2="339.53" y2="198.14" class="poly-hidden" />
+            <line x1="128.21" y1="225.77" x2="147.91" y2="219.99" class="poly-hidden" />
+            <line x1="165.45" y1="311.09" x2="171.93" y2="268.48" class="poly-hidden" />
+            <line x1="171.93" y1="268.48" x2="224.78" y2="144.19" class="poly-hidden" />
+            <line x1="254.77" y1="99.10" x2="224.78" y2="144.19" class="poly-hidden" />
+            <line x1="99.16" y1="219.48" x2="254.77" y2="422.40" class="poly-hidden" />
+            <line x1="254.77" y1="422.40" x2="220.63" y2="384.01" class="poly-hidden" />
+            <line x1="99.16" y1="219.48" x2="124.52" y2="258.62" class="poly-hidden" />
+            <line x1="139.05" y1="328.22" x2="150.88" y2="325.66" class="poly-hidden" />
+            <line x1="220.63" y1="384.01" x2="150.88" y2="325.66" class="poly-hidden" />
+            <line x1="150.88" y1="325.66" x2="173.31" y2="310.01" class="poly-hidden" />
+            <line x1="124.52" y1="258.62" x2="150.88" y2="325.66" class="poly-hidden" />
+            <line x1="339.53" y1="198.14" x2="298.09" y2="229.12" class="poly-hidden" />
+            <line x1="153.23" y1="242.96" x2="298.09" y2="229.12" class="poly-hidden" />
+            <line x1="99.16" y1="219.48" x2="153.23" y2="242.96" class="poly-hidden" />
+            <line x1="298.09" y1="229.12" x2="290.27" y2="233.46" class="poly-hidden" />
+            <line x1="153.23" y1="242.96" x2="172.10" y2="244.85" class="poly-hidden" />
+            <line x1="254.77" y1="422.40" x2="245.97" y2="363.44" class="poly-hidden" />
+            <line x1="298.09" y1="229.12" x2="245.97" y2="363.44" class="poly-hidden" />
+            <line x1="245.97" y1="363.44" x2="247.62" y2="342.79" class="poly-hidden" />
+            <line x1="153.23" y1="242.96" x2="245.97" y2="363.44" class="poly-hidden" />
+          </g>
+          <g id="faces">
+            <polygon points="324.44,207.93 128.21,225.77 172.10,244.85 290.27,233.46" fill="#5d4b30" stroke="#2b2116" stroke-width="1.2" class="poly-stroke" data-face-role="inner_frame" data-face-idx="64" />
+            <polygon points="254.77,390.39 324.44,207.93 290.27,233.46 247.62,342.79" fill="#5d4b30" stroke="#2b2116" stroke-width="1.2" class="poly-stroke" data-face-role="inner_frame" data-face-idx="67" />
+            <polygon points="128.21,225.77 324.44,207.93 290.77,197.75 170.90,208.25" fill="#5d4b30" stroke="#2b2116" stroke-width="1.2" class="poly-stroke" data-face-role="inner_frame" data-face-idx="43" />
+            <polygon points="298.84,185.33 151.42,197.82 170.90,208.25 290.77,197.75" fill="#8a7757" stroke="#2b2116" stroke-width="1.2" class="poly-stroke" data-face-role="window_reveal" data-face-idx="44" />
+            <polygon points="324.44,207.93 254.77,390.39 281.95,351.87 324.10,240.30" fill="#6b5637" stroke="#2b2116" stroke-width="1.2" class="poly-stroke" data-face-role="inner_frame" data-face-idx="31" />
+            <polygon points="288.35,375.12 339.70,237.41 324.10,240.30 281.95,351.87" fill="#877556" stroke="#2b2116" stroke-width="1.2" class="poly-stroke" data-face-role="window_reveal" data-face-idx="32" />
+            <polygon points="128.21,225.77 254.77,390.39 247.62,342.79 172.10,244.85" fill="#5d4b30" stroke="#2b2116" stroke-width="1.2" class="poly-stroke" data-face-role="inner_frame" data-face-idx="70" />
+            <polygon points="254.77,390.39 128.21,225.77 149.48,257.57 227.23,358.73" fill="#5d4b30" stroke="#2b2116" stroke-width="1.2" class="poly-stroke" data-face-role="inner_frame" data-face-idx="55" />
+            <polygon points="124.52,258.62 220.63,384.01 227.23,358.73 149.48,257.57" fill="#877556" stroke="#2b2116" stroke-width="1.2" class="poly-stroke" data-face-role="window_reveal" data-face-idx="56" />
+            <polygon points="324.44,207.93 254.77,99.10 247.00,134.07 290.77,197.75" fill="#5d4b30" stroke="#2b2116" stroke-width="1.2" class="poly-stroke" data-face-role="inner_frame" data-face-idx="40" />
+            <polygon points="400.77,284.72 324.44,207.93 324.10,240.30 367.82,288.21" fill="#6b5637" stroke="#2b2116" stroke-width="1.2" class="poly-stroke" data-face-role="inner_frame" data-face-idx="34" />
+            <polygon points="254.77,99.10 324.44,207.93 325.09,204.05 284.33,139.82" fill="#5e4c30" stroke="#2b2116" stroke-width="1.2" class="poly-stroke" data-face-role="inner_frame" data-face-idx="4" />
+            <polygon points="341.20,192.81 292.06,110.19 284.33,139.82 325.09,204.05" fill="#877556" stroke="#2b2116" stroke-width="1.2" class="poly-stroke" data-face-role="window_reveal" data-face-idx="5" />
+            <polygon points="324.44,207.93 400.77,284.72 369.64,248.31 325.09,204.05" fill="#5e4c30" stroke="#2b2116" stroke-width="1.2" class="poly-stroke" data-face-role="inner_frame" data-face-idx="1" />
+            <polygon points="400.00,247.03 341.20,192.81 325.09,204.05 369.64,248.31" fill="#9a8561" stroke="#2b2116" stroke-width="1.2" class="poly-stroke" data-face-role="window_reveal" data-face-idx="2" />
+            <polygon points="254.77,99.10 128.21,225.77 170.90,208.25 247.00,134.07" fill="#5d4b30" stroke="#2b2116" stroke-width="1.2" class="poly-stroke" data-face-role="inner_frame" data-face-idx="37" />
+            <polygon points="254.77,390.39 400.77,284.72 367.82,288.21 281.95,351.87" fill="#6b5637" stroke="#2b2116" stroke-width="1.2" class="poly-stroke" data-face-role="inner_frame" data-face-idx="28" />
+            <polygon points="254.77,57.60 99.16,219.48 122.10,211.98 216.79,115.16" fill="#bab09a" stroke="#2b2116" stroke-width="1.2" class="poly-stroke" data-face-role="outer_frame" data-face-idx="51" />
+            <polygon points="216.79,115.16 122.10,211.98 147.91,219.99 224.78,144.19" fill="#877556" stroke="#2b2116" stroke-width="1.2" class="poly-stroke" data-face-role="window_reveal" data-face-idx="53" />
+            <polygon points="254.77,422.40 440.84,293.38 375.21,317.60 264.13,396.64" fill="#a19986" stroke="#2b2116" stroke-width="1.2" class="poly-stroke" data-face-role="outer_frame" data-face-idx="24" />
+            <polygon points="128.21,225.77 165.45,311.09 173.31,310.01 149.48,257.57" fill="#5d4b30" stroke="#2b2116" stroke-width="1.2" class="poly-stroke" data-face-role="inner_frame" data-face-idx="61" />
+            <polygon points="264.13,396.64 375.21,317.60 349.55,303.87 262.29,368.40" fill="#877556" stroke="#2b2116" stroke-width="1.2" class="poly-stroke" data-face-role="window_reveal" data-face-idx="26" />
+            <polygon points="165.45,311.09 254.77,390.39 227.23,358.73 173.31,310.01" fill="#5d4b30" stroke="#2b2116" stroke-width="1.2" class="poly-stroke" data-face-role="inner_frame" data-face-idx="58" />
+            <polygon points="99.16,219.48 139.05,328.22 148.64,272.80 122.10,211.98" fill="#bab09a" stroke="#2b2116" stroke-width="1.2" class="poly-stroke" data-face-role="outer_frame" data-face-idx="45" />
+            <polygon points="122.10,211.98 148.64,272.80 171.93,268.48 147.91,219.99" fill="#94805e" stroke="#2b2116" stroke-width="1.2" class="poly-stroke" data-face-role="window_reveal" data-face-idx="47" />
+            <polygon points="139.05,328.22 254.77,422.40 264.13,396.64 199.19,338.66" fill="#a19986" stroke="#2b2116" stroke-width="1.2" class="poly-stroke" data-face-role="outer_frame" data-face-idx="21" />
+            <polygon points="199.19,338.66 264.13,396.64 262.29,368.40 211.44,319.81" fill="#877556" stroke="#2b2116" stroke-width="1.2" class="poly-stroke" data-face-role="window_reveal" data-face-idx="23" />
+            <polygon points="400.77,284.72 254.77,99.10 284.33,139.82 369.64,248.31" fill="#5e4c30" stroke="#2b2116" stroke-width="1.2" class="poly-stroke" data-face-role="inner_frame" data-face-idx="7" />
+            <polygon points="377.77,265.47 265.21,122.26 262.97,150.36 351.13,262.80" fill="#877556" stroke="#2b2116" stroke-width="1.2" class="poly-stroke" data-face-role="window_reveal" data-face-idx="11" />
+            <polygon points="440.84,293.38 254.77,57.60 265.21,122.26 377.77,265.47" fill="#a19986" stroke="#2b2116" stroke-width="1.2" class="poly-stroke" data-face-role="outer_frame" data-face-idx="9" />
+            <polygon points="139.05,328.22 254.77,57.60 216.79,115.16 148.64,272.80" fill="#bab09a" stroke="#2b2116" stroke-width="1.2" class="poly-stroke" data-face-role="outer_frame" data-face-idx="48" />
+            <polygon points="265.21,122.26 197.95,284.64 210.69,277.58 262.97,150.36" fill="#877556" stroke="#2b2116" stroke-width="1.2" class="poly-stroke" data-face-role="window_reveal" data-face-idx="14" />
+            <polygon points="197.95,284.64 377.77,265.47 351.13,262.80 210.69,277.58" fill="#a48d68" stroke="#2b2116" stroke-width="1.2" class="poly-stroke" data-face-role="window_reveal" data-face-idx="17" />
+            <polygon points="440.84,293.38 139.05,328.22 199.19,338.66 375.21,317.60" fill="#a19986" stroke="#2b2116" stroke-width="1.2" class="poly-stroke" data-face-role="outer_frame" data-face-idx="18" />
+            <polygon points="254.77,57.60 139.05,328.22 197.95,284.64 265.21,122.26" fill="#a19986" stroke="#2b2116" stroke-width="1.2" class="poly-stroke" data-face-role="outer_frame" data-face-idx="12" />
+            <polygon points="139.05,328.22 440.84,293.38 377.77,265.47 197.95,284.64" fill="#a19986" stroke="#2b2116" stroke-width="1.2" class="poly-stroke" data-face-role="outer_frame" data-face-idx="15" />
+          </g>
+        </svg>
+        </figure>
+        <section class="level-2" id="catalog-provenance">
+        <h2>Catalog Provenance<a class="headerlink" href="#catalog-provenance" title="Link to this heading">¶</a></h2>
+        <table class="docutils align-default">
+        <colgroup>
+        <col style="width: 26.0%" />
+        <col style="width: 74.0%" />
+        </colgroup>
+        <tbody>
+        <tr class="row-odd"><td><p><strong>Catalog ID</strong></p></td>
+        <td><p><code class="docutils literal notranslate"><span class="pre">TURING-06</span></code></p></td>
+        </tr>
+        <tr class="row-even"><td><p><strong>External Witness</strong></p></td>
+        <td><p><a class="reference internal" href="../../bibliography.html#cite-turing-1952"><span class="std std-ref">[turing:1952] The Chemical Basis of Morphogenesis</span></a>, § 12 (<a class="reference external" href="https://doi.org/10.1098/rstb.1952.0012">DOI: 10.1098/rstb.1952.0012</a>) &amp; <a class="reference internal" href="../../bibliography.html#cite-richards-1954"><span class="std std-ref">[richards:1954] The Morphogenesis of Radiolaria</span></a></p></td>
+        </tr>
+        <tr class="row-odd"><td><p><strong>Algebraic Field</strong></p></td>
+        <td><p><span class="math notranslate nohighlight">\(\mathbb{Q}\)</span> (exact integer polynomial coefficients)</p></td>
+        </tr>
+        <tr class="row-even"><td><p><strong>Exact SymPy Validator</strong></p></td>
+        <td><p><code class="xref py py-func docutils literal notranslate"><span class="pre">geometor.turing.spherical_modes.get_platonic_harmonic_catalog()</span></code></p></td>
+        </tr>
+        <tr class="row-odd"><td><p><strong>GEOMETOR Concordance</strong></p></td>
+        <td><p><a class="reference external" href="https://geometor.github.io/haeckel/">geometor/haeckel</a>, <a class="reference external" href="https://geometor.github.io/polyhedra/">geometor/polyhedra</a>, <a class="reference external" href="https://geometor.github.io/thompson/">geometor/thompson</a></p></td>
+        </tr>
+        </tbody>
+        </table>
+        </section>
+        <section class="level-2" id="laplacebeltrami-eigenmodes-on-the-sphere">
+        <h2>Laplace–Beltrami Eigenmodes on the Sphere<a class="headerlink" href="#laplacebeltrami-eigenmodes-on-the-sphere" title="Link to this heading">¶</a></h2>
+        <p>In Section 12 of <a class="reference internal" href="../../bibliography.html#cite-turing-1952"><span class="std std-ref">[turing:1952] The Chemical Basis of Morphogenesis</span></a>, <a class="reference internal" href="../../persons.html#person-turing"><span class="std std-ref">Alan Mathison Turing</span></a> lifted reaction-diffusion
+        theory from a 1D ring to a 2D spherical shell <span class="math notranslate nohighlight">\(S^2\)</span> of radius <span class="math notranslate nohighlight">\(R\)</span>, modeling
+        the earliest symmetry-breaking step of animal embryology—the transition of a hollow
+        spherical blastula into an axially polarized gastrula. Replacing the discrete ring
+        Laplacian <span class="math notranslate nohighlight">\(-U_s\)</span> (<a class="reference internal" href="../02_ring_spread_spectrum/index.html#turing-02"><span class="std std-ref">Discrete Ring Spectrum and Golden Spreads</span></a>) by the spherical Laplace–Beltrami operator
+        <span class="math notranslate nohighlight">\(\nabla_{S^2}^2\)</span>, every spatial eigenmode is the restriction to <span class="math notranslate nohighlight">\(x^2 + y^2 + z^2 = R^2\)</span>
+        of a homogeneous polynomial <span class="math notranslate nohighlight">\(H_\ell(x, y, z)\)</span> of degree <span class="math notranslate nohighlight">\(\ell\)</span> satisfying
+        Laplace’s equation (<a class="term-ref glossary-term" id="occ-term-spherical-harmonic-1" href="../../glossary.html#term-spherical-harmonic" data-term="spherical-harmonic" title="Glossary: The exact threshold ratio r_c = (\nu / \mu)_c of inhibitor-to-activator diffusion rates above which a homogeneously stable two-morphogen…">Spherical Harmonic</a>):</p>
+        <div class="math notranslate nohighlight">
+        \[\nabla^2 H_\ell
+        = \frac{\partial^2 H_\ell}{\partial x^2}
+        + \frac{\partial^2 H_\ell}{\partial y^2}
+        + \frac{\partial^2 H_\ell}{\partial z^2} \equiv 0,
+        \qquad
+        \nabla_{S^2}^2 \bigl(H_\ell|_{S^2}\bigr) = -\frac{\ell(\ell + 1)}{R^2} H_\ell|_{S^2}.\]</div>
+        <p>Thus the coupled <span class="math notranslate nohighlight">\(2 \times 2\)</span> growth matrix for angular degree <span class="math notranslate nohighlight">\(\ell\)</span> takes the
+        identical algebraic form <span class="math notranslate nohighlight">\(M_\ell = J_0 - \frac{\ell(\ell + 1)}{R^2} \operatorname{diag}(\mu, \nu)\)</span>.
+        When a spherical embryo grows steadily in radius <span class="math notranslate nohighlight">\(R\)</span>, the effective spectral
+        abscissa <span class="math notranslate nohighlight">\(U_\ell = \ell(\ell + 1)/R^2\)</span> sweeps past the Turing instability peak
+        <span class="math notranslate nohighlight">\(U^*\)</span> in exact integer order <span class="math notranslate nohighlight">\(\ell = 1, 2, 3, 4, \dots\)</span>.</p>
+        </section>
+        <section class="level-2" id="exact-harmonic-polynomials-for-degrees-1-through-4">
+        <h2>Exact Harmonic Polynomials for Degrees 1 through 4<a class="headerlink" href="#exact-harmonic-polynomials-for-degrees-1-through-4" title="Link to this heading">¶</a></h2>
+        <p>Each of the first four nontrivial degrees defines a canonical morphological symmetry
+        class verified symbolically by <code class="xref py py-func docutils literal notranslate"><span class="pre">geometor.turing.spherical_modes.laplacian_3d()</span></code>:</p>
+        <ol class="arabic">
+        <li><p><strong>Dipole Gastrulation Mode</strong> (<span class="math notranslate nohighlight">\(\ell = 1\)</span>, <span class="math notranslate nohighlight">\(C_{\infty v}\)</span>):</p>
+        <div class="math notranslate nohighlight">
+        \[H_1(x, y, z) = z, \qquad \nabla^2 H_1 = 0.\]</div>
+        <p>Breaks <span class="math notranslate nohighlight">\(SO(3)\)</span> rotational symmetry into a single polar axis distinguishing animal
+        and vegetal poles (corresponding to <a class="reference internal" href="../../persons.html#person-haeckel"><span class="std std-ref">Ernst Heinrich Philipp August Haeckel</span></a>’s <em>Gastraea</em> and
+        <em>Monaxonia allopola</em>).</p>
+        </li>
+        <li><p><strong>Quadrupole Axial Elongation</strong> (<span class="math notranslate nohighlight">\(\ell = 2\)</span>, <span class="math notranslate nohighlight">\(D_{\infty h}\)</span>):</p>
+        <div class="math notranslate nohighlight">
+        \[H_2(x, y, z) = 2 z^2 - x^2 - y^2, \qquad \nabla^2 H_2 = 4 - 2 - 2 = 0.\]</div>
+        <p>Produces symmetric prolate or oblate spindle polarization (<em>Monaxonia isopola</em>).</p>
+        </li>
+        <li><p><strong>Tetrahedral Harmonic</strong> (<span class="math notranslate nohighlight">\(\ell = 3\)</span>, <span class="math notranslate nohighlight">\(T_d\)</span>):</p>
+        <div class="math notranslate nohighlight">
+        \[H_3(x, y, z) = x y z, \qquad \nabla^2 H_3 = 0.\]</div>
+        <p>Realizes four symmetrically placed maxima at the vertices of a regular tetrahedron
+        <span class="math notranslate nohighlight">\((\pm 1, \pm 1, \pm 1)\)</span> with even sign product—directly matching <a class="reference internal" href="../../persons.html#person-haeckel"><span class="std std-ref">Ernst Heinrich Philipp August Haeckel</span></a>’s
+        <em>Callimitra carolotae</em> (<em>Kunstformen der Natur</em>, Tafel 31; <em>Challenger</em> Pl. 63,
+        <a class="reference internal" href="../../bibliography.html#cite-haeckel-1887"><span class="std std-ref">[haeckel:1887] Report on the Radiolaria Collected by H.M.S. Challenger</span></a>).</p>
+        <figure class="photon-picture photon-svg">
+            <svg class="euclid-graphic" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 480" width="540" height="480" data-graphic-id="turing-tetrahedral-l3" data-svg-scope="s-9badd480">
+          <style>
+            svg[data-svg-scope="s-9badd480"] { font-family: 'Fira Sans Condensed', 'Fira Sans', sans-serif }
+            svg[data-svg-scope="s-9badd480"] .poly-stroke { stroke: #2b2116; stroke-linejoin: round; stroke-linecap: round }
+            svg[data-svg-scope="s-9badd480"] .poly-hidden { stroke: #94a3b8; stroke-dasharray: 3 3; stroke-width: 1.0; opacity: 0.5; fill: none }
+            svg[data-svg-scope="s-9badd480"] .poly-gold { fill: #f59e0b; fill-opacity: 0.30; stroke: #b45309; stroke-width: 2.5; stroke-linejoin: round }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-9badd480"] .poly-stroke { stroke: #e8dec8 }
+            body:not(.light-mode):not([data-theme="light"]) svg[data-svg-scope="s-9badd480"] .poly-hidden { stroke: #64748b; opacity: 0.6 }
+            svg[data-svg-scope="s-9badd480"] html[data-theme="dark"] .poly-stroke { stroke: #e8dec8 }
+            svg[data-svg-scope="s-9badd480"] html[data-theme="dark"] .poly-hidden { stroke: #64748b; opacity: 0.6 }
+          </style>
+          <defs />
+          <g id="hidden-edges">
+            <line x1="309.39" y1="422.40" x2="321.94" y2="343.70" class="poly-hidden" />
+            <line x1="417.63" y1="132.29" x2="321.94" y2="343.70" class="poly-hidden" />
+            <line x1="472.33" y1="57.60" x2="417.63" y2="132.29" class="poly-hidden" />
+            <line x1="321.94" y1="343.70" x2="312.08" y2="313.84" class="poly-hidden" />
+            <line x1="309.39" y1="422.40" x2="248.82" y2="255.50" class="poly-hidden" />
+            <line x1="248.82" y1="255.50" x2="281.52" y2="250.01" class="poly-hidden" />
+            <line x1="321.94" y1="343.70" x2="281.52" y2="250.01" class="poly-hidden" />
+            <line x1="472.33" y1="57.60" x2="248.82" y2="255.50" class="poly-hidden" />
+            <line x1="432.36" y1="86.66" x2="374.17" y2="124.36" class="poly-hidden" />
+            <line x1="111.23" y1="99.94" x2="180.13" y2="133.20" class="poly-hidden" />
+            <line x1="301.83" y1="373.98" x2="294.32" y2="295.79" class="poly-hidden" />
+            <line x1="248.82" y1="255.50" x2="254.76" y2="212.07" class="poly-hidden" />
+            <line x1="472.33" y1="57.60" x2="386.86" y2="90.58" class="poly-hidden" />
+            <line x1="248.82" y1="255.50" x2="67.67" y2="72.99" class="poly-hidden" />
+            <line x1="67.67" y1="72.99" x2="151.27" y2="100.38" class="poly-hidden" />
+            <line x1="254.76" y1="212.07" x2="151.27" y2="100.38" class="poly-hidden" />
+            <line x1="151.27" y1="100.38" x2="176.44" y2="120.90" class="poly-hidden" />
+            <line x1="386.86" y1="90.58" x2="151.27" y2="100.38" class="poly-hidden" />
+            <line x1="67.67" y1="72.99" x2="127.07" y2="145.89" class="poly-hidden" />
+            <line x1="266.91" y1="347.63" x2="127.07" y2="145.89" class="poly-hidden" />
+            <line x1="309.39" y1="422.40" x2="266.91" y2="347.63" class="poly-hidden" />
+            <line x1="248.82" y1="255.50" x2="234.91" y2="252.81" class="poly-hidden" />
+          </g>
+          <g id="faces">
+            <polygon points="253.36,246.02 432.36,86.66 364.56,112.60 258.42,210.08" fill="#5d4b30" stroke="#2b2116" stroke-width="1.2" class="poly-stroke" data-face-role="inner_frame" data-face-idx="19" />
+            <polygon points="386.86,90.58 254.76,212.07 258.42,210.08 364.56,112.60" fill="#b39a71" stroke="#2b2116" stroke-width="1.2" class="poly-stroke" data-face-role="window_reveal" data-face-idx="20" />
+            <polygon points="432.36,86.66 253.36,246.02 280.30,241.09 389.06,146.07" fill="#705a39" stroke="#2b2116" stroke-width="1.2" class="poly-stroke" data-face-role="inner_frame" data-face-idx="7" />
+            <polygon points="281.52,250.01 417.63,132.29 389.06,146.07 280.30,241.09" fill="#877556" stroke="#2b2116" stroke-width="1.2" class="poly-stroke" data-face-role="window_reveal" data-face-idx="8" />
+            <polygon points="111.23,99.94 253.36,246.02 258.42,210.08 176.44,120.90" fill="#5d4b30" stroke="#2b2116" stroke-width="1.2" class="poly-stroke" data-face-role="inner_frame" data-face-idx="22" />
+            <polygon points="253.36,246.02 111.23,99.94 157.47,157.26 242.24,243.33" fill="#5d4b30" stroke="#2b2116" stroke-width="1.2" class="poly-stroke" data-face-role="inner_frame" data-face-idx="31" />
+            <polygon points="127.07,145.89 234.91,252.81 242.24,243.33 157.47,157.26" fill="#877556" stroke="#2b2116" stroke-width="1.2" class="poly-stroke" data-face-role="window_reveal" data-face-idx="32" />
+            <polygon points="253.36,246.02 301.83,373.98 312.08,313.84 280.30,241.09" fill="#705a39" stroke="#2b2116" stroke-width="1.2" class="poly-stroke" data-face-role="inner_frame" data-face-idx="4" />
+            <polygon points="301.83,373.98 253.36,246.02 242.24,243.33 268.58,316.79" fill="#5d4b30" stroke="#2b2116" stroke-width="1.2" class="poly-stroke" data-face-role="inner_frame" data-face-idx="34" />
+            <polygon points="234.91,252.81 266.91,347.63 268.58,316.79 242.24,243.33" fill="#9f8965" stroke="#2b2116" stroke-width="1.2" class="poly-stroke" data-face-role="window_reveal" data-face-idx="35" />
+            <polygon points="432.36,86.66 111.23,99.94 176.44,120.90 364.56,112.60" fill="#5d4b30" stroke="#2b2116" stroke-width="1.2" class="poly-stroke" data-face-role="inner_frame" data-face-idx="25" />
+            <polygon points="301.83,373.98 432.36,86.66 389.06,146.07 312.08,313.84" fill="#705a39" stroke="#2b2116" stroke-width="1.2" class="poly-stroke" data-face-role="inner_frame" data-face-idx="1" />
+            <polygon points="472.33,57.60 67.67,72.99 154.91,115.11 399.86,104.49" fill="#a19986" stroke="#2b2116" stroke-width="1.2" class="poly-stroke" data-face-role="outer_frame" data-face-idx="9" />
+            <polygon points="399.86,104.49 154.91,115.11 180.13,133.20 374.17,124.36" fill="#877556" stroke="#2b2116" stroke-width="1.2" class="poly-stroke" data-face-role="window_reveal" data-face-idx="11" />
+            <polygon points="111.23,99.94 301.83,373.98 268.58,316.79 157.47,157.26" fill="#5d4b30" stroke="#2b2116" stroke-width="1.2" class="poly-stroke" data-face-role="inner_frame" data-face-idx="28" />
+            <polygon points="299.66,321.77 399.86,104.49 374.17,124.36 294.32,295.79" fill="#8f7b5a" stroke="#2b2116" stroke-width="1.2" class="poly-stroke" data-face-role="window_reveal" data-face-idx="17" />
+            <polygon points="309.39,422.40 472.33,57.60 399.86,104.49 299.66,321.77" fill="#a19986" stroke="#2b2116" stroke-width="1.2" class="poly-stroke" data-face-role="outer_frame" data-face-idx="15" />
+            <polygon points="154.91,115.11 299.66,321.77 294.32,295.79 180.13,133.20" fill="#877556" stroke="#2b2116" stroke-width="1.2" class="poly-stroke" data-face-role="window_reveal" data-face-idx="14" />
+            <polygon points="67.67,72.99 309.39,422.40 299.66,321.77 154.91,115.11" fill="#a19986" stroke="#2b2116" stroke-width="1.2" class="poly-stroke" data-face-role="outer_frame" data-face-idx="12" />
+          </g>
+        </svg>
+        </figure>
+        </li>
+        <li><p><strong>Octahedral / Cubic Harmonic</strong> (<span class="math notranslate nohighlight">\(\ell = 4\)</span>, <span class="math notranslate nohighlight">\(O_h\)</span>):</p>
+        <div class="math notranslate nohighlight">
+        \[H_4(x, y, z) = x^4 + y^4 + z^4 - 3\bigl(x^2 y^2 + y^2 z^2 + z^2 x^2\bigr).\]</div>
+        <p>Its exact Laplacian vanishes identically:</p>
+        <div class="math notranslate nohighlight">
+        \[\nabla^2 H_4
+        = 12(x^2 + y^2 + z^2) - 3 \cdot 2\bigl((y^2 + z^2) + (z^2 + x^2) + (x^2 + y^2)\bigr)
+        = 0.\]</div>
+        <p>Its six positive maxima on <span class="math notranslate nohighlight">\(S^2\)</span> lie precisely on the coordinate axes
+        <span class="math notranslate nohighlight">\((\pm 1, 0, 0), (0, \pm 1, 0), (0, 0, \pm 1)\)</span>—reproducing the octahedral
+        radiolarian <em>Circoporus octahedrus</em> and <em>Hexacontium</em> documented in <a class="reference internal" href="../../bibliography.html#cite-haeckel-1887"><span class="std std-ref">[haeckel:1887] Report on the Radiolaria Collected by H.M.S. Challenger</span></a>
+        and <a class="reference internal" href="../../bibliography.html#cite-haeckel-1899"><span class="std std-ref">[haeckel:1899] Kunstformen der Natur</span></a> and modeled by <a class="reference internal" href="../../persons.html#person-richards"><span class="std std-ref">Bernard Richards</span></a> (<a class="reference internal" href="../../bibliography.html#cite-richards-1954"><span class="std std-ref">[richards:1954] The Morphogenesis of Radiolaria</span></a>).</p>
+        </li>
+        </ol>
+        </section>
+        <section class="level-2" id="machine-verified-lower-spherical-harmonics">
+        <h2>Machine-Verified Lower Spherical Harmonics<a class="headerlink" href="#machine-verified-lower-spherical-harmonics" title="Link to this heading">¶</a></h2>
+        <table class="docutils align-default">
+        <colgroup>
+        <col style="width: 10.0%" />
+        <col style="width: 14.0%" />
+        <col style="width: 26.0%" />
+        <col style="width: 20.0%" />
+        <col style="width: 30.0%" />
+        </colgroup>
+        <thead>
+        <tr class="row-odd"><th class="head"><p>Degree <span class="math notranslate nohighlight">\(\ell\)</span></p></th>
+        <th class="head"><p>Group</p></th>
+        <th class="head"><p>Exact Polynomial <span class="math notranslate nohighlight">\(H_\ell(x, y, z)\)</span></p></th>
+        <th class="head"><p>Eigenvalue <span class="math notranslate nohighlight">\(-\ell(\ell+1)\)</span></p></th>
+        <th class="head"><p>Morphological Correlate</p></th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">1</span></code></p></td>
+        <td><p><span class="math notranslate nohighlight">\(C_{\infty v}\)</span></p></td>
+        <td><p><span class="math notranslate nohighlight">\(z\)</span></p></td>
+        <td><p><span class="math notranslate nohighlight">\(-2\)</span></p></td>
+        <td><p>Gastrulation blastopore axis</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">2</span></code></p></td>
+        <td><p><span class="math notranslate nohighlight">\(D_{\infty h}\)</span></p></td>
+        <td><p><span class="math notranslate nohighlight">\(2z^2 - x^2 - y^2\)</span></p></td>
+        <td><p><span class="math notranslate nohighlight">\(-6\)</span></p></td>
+        <td><p>Bipolar spindle (<em>Monaxonia isopola</em>)</p></td>
+        </tr>
+        <tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">3</span></code></p></td>
+        <td><p><span class="math notranslate nohighlight">\(T_d\)</span></p></td>
+        <td><p><span class="math notranslate nohighlight">\(xyz\)</span></p></td>
+        <td><p><span class="math notranslate nohighlight">\(-12\)</span></p></td>
+        <td><p><em>Callimitra carolotae</em> (Tafel 31)</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">4</span></code></p></td>
+        <td><p><span class="math notranslate nohighlight">\(O_h\)</span></p></td>
+        <td><p><span class="math notranslate nohighlight">\(x^4 + y^4 + z^4 - 3(x^2 y^2 + y^2 z^2 + z^2 x^2)\)</span></p></td>
+        <td><p><span class="math notranslate nohighlight">\(-20\)</span></p></td>
+        <td><p><em>Circoporus octahedrus</em> (<em>Challenger</em> Pl. 117)</p></td>
+        </tr>
+        </tbody>
+        </table>
+        </section>
+        </section>
+
+      </div>
+      <footer class="book-footer">
+        <div class="book-footer-ornament">&#10086;</div>
+        <div class="book-footer-nav">
+          <div class="book-nav-prev">
+            <a class="book-nav-btn" href="../05_triple_wave_resonance/index.html" title="Critical-Circle Triple-Wave Resonance">&larr; <span class="nav-label">Prev</span></a>
+          </div>
+          <div class="book-nav-center">
+            <div class="book-nav-center-row">
+              <a class="book-toc-link" href="../index.html">Morphogenesis and Phyllotaxis</a>
+              <span class="book-track-sep">&middot;</span>
+              <a class="book-toc-link book-outline-footer-link" href="../outline.html" data-outline-toggle>Outline</a>
+            </div>
+          </div>
+          <div class="book-nav-next">
+            <a class="book-nav-btn" href="../07_icosahedral_radiolaria/index.html" title="Icosahedral Spherical Harmonic and Radiolarian Morphogenesis"><span class="nav-label">Next</span> &rarr;</a>
+          </div>
+        </div>
+      </footer>
+      <div class="book-outline-backdrop" data-outline-close hidden></div>
+      <aside id="book-outline-drawer" class="book-outline-drawer" aria-label="Full Book Outline" hidden>
+        <div class="book-outline-drawer-header">
+          <div class="book-outline-drawer-heading">
+            <span class="book-outline-drawer-kicker">Book Outline</span>
+            <strong class="book-outline-drawer-title">Morphogenesis and Phyllotaxis</strong>
+          </div>
+          <div class="book-outline-drawer-actions">
+            <a class="book-outline-fullpage-link" href="../outline.html" title="Open full-page outline">Full Page &nearr;</a>
+            <button type="button" class="book-outline-close-btn" data-outline-close aria-label="Close outline">&times;</button>
+          </div>
+        </div>
+        <div class="book-outline-controls">
+          <input type="search" class="book-outline-search" placeholder="Filter sections, chapters, propositions..." aria-label="Filter book outline" />
+          <div class="book-outline-btn-group">
+            <button type="button" class="book-outline-ctrl-btn" data-outline-expand>Expand all</button>
+            <button type="button" class="book-outline-ctrl-btn" data-outline-collapse>Collapse all</button>
+          </div>
+        </div>
+        <nav class="book-outline-drawer-body" aria-label="Complete Book Hierarchy"></nav>
+      </aside>
+    </article>
+  </main>
+  <div class="asides">
+    <aside class="aside-search">
+      <h3>Search</h3>
+      <div id="searchbox" role="search">
+        <form id="rtd-search-form" class="wy-form search-form" action="../../search.html" method="get">
+          <div class="search-field">
+            <input type="search" name="q" placeholder="Search docs..." aria-label="Search docs" autocomplete="off" />
+            <button type="submit" class="search-submit" aria-label="Search" title="Search">
+              <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+            </button>
+          </div>
+          <input type="hidden" name="check_keywords" value="yes" />
+          <input type="hidden" name="area" value="default" />
+        </form>
+      </div>
+    </aside>
+    <aside class="aside-recent-logs">
+      <h3>Recent Logs</h3>
+      <ul>
+        <li><a href="../../log/26.341-000000/index.html">Launch turing Mathematical Catalog (Morphogenesis, 0.1.0)</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-tags">
+      <h3>Tags</h3>
+      <ul>
+        <li><a href="../../tags/catalog.html">catalog</a></li>
+        <li><a href="../../tags/init.html">init</a></li>
+        <li><a href="../../tags/morphogenesis.html">morphogenesis</a></li>
+        <li><a href="../../tags/phyllotaxis.html">phyllotaxis</a></li>
+        <li><a href="../../tags/spherical-harmonics.html">spherical-harmonics</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-categories">
+      <h3>Categories</h3>
+      <ul>
+        <li><a href="../../categories/release.html">release</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-types">
+      <h3>Types</h3>
+      <ul>
+        <li><a href="../../types/book.html">book</a></li>
+        <li><a href="../../types/catalog_entry.html">catalog_entry</a></li>
+        <li><a href="../../types/log.html">log</a></li>
+        <li><a href="../../types/source_record.html">source_record</a></li>
+      </ul>
+    </aside>
+  </div>
+  <footer>
+    <div class="footer-nav">
+      <ul>
+        <li><a href="../../glossary.html"  >Glossary</a></li>
+        <li><a href="../../connect.html"  >Connect</a></li>
+        <li><a href="../../todos/index.html"  >Todos</a></li>
+        <li><a href="../../changelog.html"  >changelog</a></li>
+        <li><a href="https://github.com/geometor/turing" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://github.com/geometor/turing/issues" target="_blank" rel="noopener">Support</a></li>
+      </ul>
+    </div>
+    <hr />
+    <div role="contentinfo">
+      <p>
+        &copy; Copyright 2026, GEOMETOR.
+      </p>
+    </div>
+  </footer>
+
+  <script src="../../_static/jquery.js?v=5d32c60e"></script>
+  <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+  <script src="../../_static/documentation_options.js?v=01f34227"></script>
+  <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+  <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+  <script src="../../_static/js/collection_controls.js?v=aec22690"></script>
+  <script src="../../_static/js/collection_directory.js?v=7a037c0e"></script>
+  <script src="../../_static/js/geometor-stage.js?v=7baf8423"></script>
+  <script src="../../_static/js/geometor_interactive.js?v=171809dd"></script>
+  <script src="../../_static/js/margin_notes.js?v=b3cd3304"></script>
+  <script src="../../_static/js/book_outline.js?v=aca1ae7c"></script>
+  <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
+  <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+  <script src="../../_static/js/search_highlight.js"></script>
+
+</body>
+</html>

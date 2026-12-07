@@ -1,0 +1,11 @@
+src.geometor.turing.__main__
+============================
+
+.. py:module:: src.geometor.turing.__main__
+
+.. autoapi-nested-parse::
+
+   Package entry point for ``python -m geometor.turing``.
+
+
+

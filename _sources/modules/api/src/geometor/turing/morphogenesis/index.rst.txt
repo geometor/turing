@@ -1,0 +1,253 @@
+src.geometor.turing.morphogenesis
+=================================
+
+.. py:module:: src.geometor.turing.morphogenesis
+
+.. autoapi-nested-parse::
+
+   Exact symbolic reaction-diffusion morphogenesis engine for Alan Turing (1952).
+
+   Formalizes *The Chemical Basis of Morphogenesis* (*Phil. Trans. R. Soc. Lond. B*,
+   Vol. 237, No. 641, 14 August 1952, pp. 37–72) in 100% exact symbolic algebra
+   over :math:`\mathbb{Q}`, :math:`\mathbb{Q}(\phi)`, and cyclotomic radical fields:
+
+   - **Section 4 two-cell system**: exact Jacobian :math:`J_0`, homogeneous stability
+     (:math:`\lambda_0 = -1`), critical diffusion ratio :math:`r_c = 49/25 = (7/5)^2`,
+     and Turing's worked parameters (:math:`\mu = 1/2, \nu = 9/2`) producing exact
+     integer eigenvalues :math:`\lambda_+ = +2, \lambda_- = -14` and eigenvector
+     :math:`(3, 1)^T`.
+   - **Sections 6 & 10 discrete N-cell ring**: exact discrete Laplacian eigenvalues
+     :math:`-U_s = -4\sin^2(\pi s/N) = -4\operatorname{spread}(\pi s/N)`, proving
+     that every even mode on Turing's :math:`N = 20` ring lies strictly inside
+     :math:`\mathbb{Q}(\phi)` (:math:`U_2 = \phi^{-2}, U_4 = 3-\phi, U_5 = 2,
+     U_6 = \phi^2, U_8 = 2+\phi, U_{10} = 4`).
+   - **Sections 7–9 asymptotic regimes (a)–(f)**: exact symbolic classification of
+     stationary waves, travelling oscillations, and extreme short/long-wavelength
+     instabilities via Routh–Hurwitz and discriminant invariants.
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.geometor.turing.morphogenesis.PHI
+   src.geometor.turing.morphogenesis.PHI_INV
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   src.geometor.turing.morphogenesis.TwoCellInstability
+   src.geometor.turing.morphogenesis.RingMode
+   src.geometor.turing.morphogenesis.TuringRegime
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.geometor.turing.morphogenesis.analyze_two_cell_system
+   src.geometor.turing.morphogenesis.verify_turing_two_cell_example
+   src.geometor.turing.morphogenesis.ring_laplacian_spread
+   src.geometor.turing.morphogenesis.twenty_cell_ring_spectrum
+   src.geometor.turing.morphogenesis.ring_dispersion_eigenvalues
+   src.geometor.turing.morphogenesis.get_six_turing_regimes
+
+
+Module Contents
+---------------
+
+.. py:data:: PHI
+   :type:  sympy.Expr
+
+.. py:data:: PHI_INV
+   :type:  sympy.Expr
+
+.. py:class:: TwoCellInstability
+
+   Exact symbolic solution of a two-cell linear reaction-diffusion system.
+
+
+   .. py:attribute:: jacobian_homogeneous
+      :type:  sympy.Matrix
+
+
+   .. py:attribute:: homogeneous_trace
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: homogeneous_det
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: homogeneous_eigenvalues
+      :type:  tuple[sympy.Expr, sympy.Expr]
+
+
+   .. py:attribute:: diffusion_mu
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: diffusion_nu
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: critical_ratio
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: coupled_matrix
+      :type:  sympy.Matrix
+
+
+   .. py:attribute:: coupled_trace
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: coupled_det
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: coupled_eigenvalues
+      :type:  tuple[sympy.Expr, sympy.Expr]
+
+
+   .. py:attribute:: unstable_eigenvector
+      :type:  sympy.Matrix
+
+
+   .. py:attribute:: is_turing_unstable
+      :type:  bool
+
+
+.. py:class:: RingMode
+
+   Exact spectral datum for Fourier mode ``s`` on a discrete ``N``-cell ring.
+
+
+   .. py:attribute:: n_cells
+      :type:  int
+
+
+   .. py:attribute:: mode_s
+      :type:  int
+
+
+   .. py:attribute:: spread
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: laplacian_u
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: in_golden_field
+      :type:  bool
+
+
+   .. py:attribute:: field_label
+      :type:  str
+
+
+.. py:class:: TuringRegime
+
+   One of Turing's six asymptotic dynamical regimes (a)–(f) (§§ 7–9).
+
+
+   .. py:attribute:: code
+      :type:  str
+
+
+   .. py:attribute:: name
+      :type:  str
+
+
+   .. py:attribute:: oscillatory
+      :type:  bool
+
+
+   .. py:attribute:: wavelength_character
+      :type:  str
+
+
+   .. py:attribute:: algebraic_condition
+      :type:  str
+
+
+   .. py:attribute:: biological_example
+      :type:  str
+
+
+.. py:function:: analyze_two_cell_system(a: sympy.Expr, b: sympy.Expr, c: sympy.Expr, d: sympy.Expr, mu: sympy.Expr, nu: sympy.Expr) -> TwoCellInstability
+
+   Compute exact homogeneous and coupled-mode spectra for a two-cell system.
+
+   In Turing's § 4 notation, the two cells exchange morphogens :math:`X, Y` at
+   rates :math:`\mu, \nu > 0`; the antisymmetric difference mode evolves under
+   :math:`M = J_0 - 2\operatorname{diag}(\mu, \nu)`.
+
+   :param a: Partial derivative :math:`\partial f/\partial X` (activator self-rate).
+   :param b: Partial derivative :math:`\partial f/\partial Y` (inhibitor effect on X).
+   :param c: Partial derivative :math:`\partial g/\partial X` (activator effect on Y).
+   :param d: Partial derivative :math:`\partial g/\partial Y` (inhibitor self-decay).
+   :param mu: Diffusion rate of morphogen X between the two cells.
+   :param nu: Diffusion rate of morphogen Y between the two cells.
+
+   :returns: Exact :class:`TwoCellInstability` containing symbolic eigenvalues,
+             critical diffusion ratio :math:`r_c`, and unstable eigenvector.
+
+
+.. py:function:: verify_turing_two_cell_example() -> TwoCellInstability
+
+   Verify Turing's exact § 4 numerical two-cell instability over :math:`\mathbb{Q}`.
+
+   Parameters: :math:`a = 5, b = -6, c = 6, d = -7, \mu = 1/2, \nu = 9/2`.
+   Proves :math:`\lambda_0 = -1` (double root, stable), exact critical ratio
+   :math:`r_c = 49/25 = (7/5)^2`, and coupled eigenvalues :math:`\lambda_+ = +2`,
+   :math:`\lambda_- = -14` with unstable eigenvector :math:`(3, 1)^T`.
+
+
+.. py:function:: ring_laplacian_spread(n_cells: int, mode_s: int) -> tuple[sympy.Expr, sympy.Expr]
+
+   Return exact Rational Trigonometry spread and discrete ring Laplacian :math:`U_s`.
+
+   For a ring of :math:`N` cells, Fourier mode :math:`s` has discrete Laplacian
+   eigenvalue :math:`-U_s` where
+
+   .. math::
+
+      \operatorname{spread}(\pi s / N) = \sin^2(\pi s / N),
+      \qquad
+      U_s = 4\sin^2(\pi s / N) = 2 - 2\cos(2\pi s / N).
+
+   :param n_cells: Positive integer number of cells :math:`N`.
+   :param mode_s: Integer Fourier mode index :math:`0 \le s \le N // 2`.
+
+   :returns: Tuple ``(spread, U_s)`` in exact symbolic form.
+
+
+.. py:function:: twenty_cell_ring_spectrum() -> tuple[RingMode, ...]
+
+   Compute exact symbolic spectrum for Turing's § 10 :math:`N = 20` cell ring.
+
+   Proves symbolically that all even modes plus :math:`s = 5` lie strictly in
+   :math:`\mathbb{Q}(\phi)` (:math:`U_0 = 0, U_2 = \phi^{-2}, U_4 = 3-\phi,
+   U_5 = 2, U_6 = \phi^2, U_8 = 2+\phi, U_{10} = 4`), while odd non-5 modes
+   lie in :math:`\mathbb{Q}(\phi, \sqrt{\phi+2})`.
+
+
+.. py:function:: ring_dispersion_eigenvalues(a: sympy.Expr, b: sympy.Expr, c: sympy.Expr, d: sympy.Expr, mu: sympy.Expr, nu: sympy.Expr, u_val: sympy.Expr) -> tuple[sympy.Expr, sympy.Expr]
+
+   Return exact temporal eigenvalues :math:`(\lambda_+(U), \lambda_-(U))`.
+
+
+.. py:function:: get_six_turing_regimes() -> tuple[TuringRegime, ...]
+
+   Return Turing's six asymptotic linear instability regimes (a)–(f) (§§ 7–9).
+
+

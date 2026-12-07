@@ -1,0 +1,641 @@
+src.geometor.turing
+===================
+
+.. py:module:: src.geometor.turing
+
+.. autoapi-nested-parse::
+
+   Public package interface for ``geometor.turing``.
+
+   Exact symbolic reaction-diffusion eigenmodes, ``SL(2, Z)`` cylindrical
+   phyllotaxis lattices, Platonic spherical harmonics, and theme-adaptive
+   ``.euclid-graphic`` SVG figure generators honoring Alan Mathison Turing's late
+   morphogenesis work (1950–1954).
+
+
+
+Submodules
+----------
+
+.. toctree::
+   :maxdepth: 1
+
+   /modules/api/src/geometor/turing/__main__/index
+   /modules/api/src/geometor/turing/app/index
+   /modules/api/src/geometor/turing/catalog/index
+   /modules/api/src/geometor/turing/figures/index
+   /modules/api/src/geometor/turing/morphogenesis/index
+   /modules/api/src/geometor/turing/phyllotaxis_lattice/index
+   /modules/api/src/geometor/turing/spherical_modes/index
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.geometor.turing.PHI
+   src.geometor.turing.PHI_INV
+   src.geometor.turing.MATRIX_L
+   src.geometor.turing.MATRIX_Q
+   src.geometor.turing.MATRIX_R
+   src.geometor.turing.__version__
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   src.geometor.turing.CatalogEntrySpec
+   src.geometor.turing.RingMode
+   src.geometor.turing.TuringRegime
+   src.geometor.turing.TwoCellInstability
+   src.geometor.turing.ParastichyState
+   src.geometor.turing.TripleWaveResonanceProof
+   src.geometor.turing.SphericalHarmonicMode
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.geometor.turing.main
+   src.geometor.turing.run
+   src.geometor.turing.assert_no_floats
+   src.geometor.turing.load_catalog_manifest
+   src.geometor.turing.generate_all_figures
+   src.geometor.turing.render_medallion_svg
+   src.geometor.turing.render_parastichy_lattice_svg
+   src.geometor.turing.render_platonic_harmonic_solid_svg
+   src.geometor.turing.render_ring_20_spectrum_svg
+   src.geometor.turing.render_spherical_harmonics_svg
+   src.geometor.turing.render_two_cell_eigenmodes_svg
+   src.geometor.turing.analyze_two_cell_system
+   src.geometor.turing.get_six_turing_regimes
+   src.geometor.turing.ring_dispersion_eigenvalues
+   src.geometor.turing.ring_laplacian_spread
+   src.geometor.turing.twenty_cell_ring_spectrum
+   src.geometor.turing.verify_turing_two_cell_example
+   src.geometor.turing.bravais_parastichy_matrix
+   src.geometor.turing.fibonacci_parastichy_chain
+   src.geometor.turing.prove_stern_brocot_isomorphism
+   src.geometor.turing.prove_triple_wave_resonance
+   src.geometor.turing.reciprocal_flow_vectors
+   src.geometor.turing.get_platonic_harmonic_catalog
+   src.geometor.turing.get_platonic_harmonic_mode
+   src.geometor.turing.icosahedral_harmonic_l6
+   src.geometor.turing.laplacian_3d
+   src.geometor.turing.verify_icosahedral_invariance
+
+
+Package Contents
+----------------
+
+.. py:function:: main() -> None
+
+   Console-script entry point.
+
+
+.. py:function:: run(argv: collections.abc.Sequence[str] | None = None) -> int
+
+   Execute the command-line workflow.
+
+   :param argv: Optional sequence of CLI arguments (defaults to empty list when ``None``).
+
+   :returns: Exit code (``0`` on success).
+
+
+.. py:class:: CatalogEntrySpec
+
+   Metadata descriptor for an atomic mathematical catalog entry.
+
+
+   .. py:attribute:: id
+      :type:  str
+
+
+   .. py:attribute:: chapter
+      :type:  str
+
+
+   .. py:attribute:: title
+      :type:  str
+
+
+   .. py:attribute:: source_locus
+      :type:  str
+
+
+   .. py:attribute:: field
+      :type:  str
+      :value: 'Q(phi)'
+
+
+
+   .. py:attribute:: status
+      :type:  str
+      :value: 'planned'
+
+
+
+.. py:function:: assert_no_floats(expr: object) -> None
+
+   Raise ``TypeError`` if ``expr`` is a Python ``float`` or contains ``sympy.Float`` atoms.
+
+   :param expr: Python object or SymPy symbolic expression to inspect.
+
+   :raises TypeError: If any floating-point approximation is present.
+
+
+.. py:function:: load_catalog_manifest(manifest_path: pathlib.Path | None = None) -> list[CatalogEntrySpec]
+
+   Load atomic catalog entries from ``resources/catalog_manifest.json``.
+
+   :param manifest_path: Optional override path to a catalog manifest JSON file.
+
+   :returns: Ordered list of :class:`CatalogEntrySpec` records.
+
+
+.. py:function:: generate_all_figures(docsrc_dir: pathlib.Path) -> dict[str, pathlib.Path]
+
+   Generate and write all calibrated SVGs and the Pantheon medallion into ``docsrc/``.
+
+   :param docsrc_dir: Path to the repository's ``docsrc/`` directory.
+
+   :returns: Mapping of logical figure keys to written output :class:`~pathlib.Path` objects.
+
+
+.. py:function:: render_medallion_svg() -> str
+
+   Render the clean ``emblem_only`` Pantheon medallion for ``geometor/turing``.
+
+   Dimensions ``viewBox="0 0 200 200"``, dark circular badge ``#0e1410`` with
+   emerald ``#2e6f40`` and gold ``#d4af37`` accents depicting:
+
+   - A 20-cell reaction-diffusion ring (:math:`N = 20`, Turing § 10),
+   - A continuous sinusoidal standing wave (:math:`s = 4`, :math:`U_4 = 3 - \phi`),
+   - A central projected icosahedral radiolarian core (:math:`I_h`, :math:`\ell = 6`).
+
+
+.. py:function:: render_parastichy_lattice_svg() -> str
+
+   Render the ``SL(2, Z)`` cylindrical lattice and triple-wave resonance circle.
+
+   Left panel displays the unrolled cylindrical Bravais lattice of golden-angle
+   primordia (:math:`\alpha = \phi^{-2}`) with opposing ``(3, 5)`` parastichies
+   and the unimodular fundamental parallelogram (:math:`\det = \pm 1`).
+   Right panel displays Turing's reciprocal flow-vector critical circle
+   :math:`|\mathbf{k}|^2 = k_c^2` inscribed with the exact equilateral resonance
+   triangle :math:`\mathbf{k}_1 + \mathbf{k}_2 + \mathbf{k}_3 = \mathbf{0}`
+   (spread :math:`3/4`), enforcing :math:`m + n = p`.
+
+   :returns: Valid XML SVG string with 5-layer ``.euclid-graphic`` structure.
+
+
+.. py:function:: render_platonic_harmonic_solid_svg(solid_name: str, *, yaw_deg: float = 28.0, pitch_deg: float = 19.0, style: str = 'woodcut_vacuum', width: int = 540, height: int = 480, graphic_id: str | None = None) -> str
+
+   Render a vacuated Platonic spherical-harmonic cage via ``geometor.polyhedra``.
+
+   :param solid_name: Canonical Platonic name (``"tetrahedron"``, ``"octahedron"``,
+                      or ``"icosahedron"``).
+   :param yaw_deg: Orbit camera yaw angle in degrees.
+   :param pitch_deg: Orbit camera pitch angle in degrees.
+   :param style: ``geometor.polyhedra`` SVG style (defaults to ``"woodcut_vacuum"``).
+   :param width: Viewport width in pixels.
+   :param height: Viewport height in pixels.
+   :param graphic_id: Optional ``data-graphic-id`` attribute.
+
+   :returns: Valid XML ``.euclid-graphic`` SVG string with zero ``<script>`` elements.
+
+
+.. py:function:: render_ring_20_spectrum_svg() -> str
+
+   Render Turing's § 10 ``N = 20`` ring mode ``s = 4`` and exact spread spectrum.
+
+   Uses :func:`~geometor.turing.morphogenesis.twenty_cell_ring_spectrum` to plot
+   both the 20-cell ring deformed by the :math:`s = 4` standing wave
+   (:math:`U_4 = 3 - \phi \in \mathbb{Q}(\phi)`) and the complete exact spectrum
+   :math:`U_s = 4\operatorname{spread}(\pi s / 20)` for :math:`s = 0, \dots, 10`.
+
+   :returns: Valid XML SVG string with 5-layer ``.euclid-graphic`` structure.
+
+
+.. py:function:: render_spherical_harmonics_svg() -> str
+
+   Render the vacuated icosahedral :math:`I_h` :math:`\ell = 6` radiolarian cage.
+
+   Produces the canonical ``turing_spherical_harmonics.svg`` honoring Alan Turing
+   and Bernard Richards (1954) alongside Ernst Haeckel's *Circogonia icosahedra*.
+
+
+.. py:function:: render_two_cell_eigenmodes_svg() -> str
+
+   Render Turing's § 4 two-cell dispersion curve and eigenvector portrait.
+
+   Computes the exact symbolic dispersion curve :math:`\lambda_+(U)` for
+   :math:`a = 5, b = -6, c = 6, d = -7, \mu = 1/2, \nu = 9/2` directly via
+   :func:`~geometor.turing.morphogenesis.ring_dispersion_eigenvalues`, highlighting
+   the homogeneous root :math:`(0, -1)`, the unstable band :math:`\lambda_+(U) > 0`,
+   the exact global maximum :math:`(2, +2)`, and the coupled saddle eigenvectors
+   :math:`\mathbf{v}_+ = (3, 1)^T` and :math:`\mathbf{v}_- = (1, 3)^T`.
+
+   :returns: Valid XML SVG string with 5-layer ``.euclid-graphic`` structure.
+
+
+.. py:data:: PHI
+   :type:  sympy.Expr
+
+.. py:data:: PHI_INV
+   :type:  sympy.Expr
+
+.. py:class:: RingMode
+
+   Exact spectral datum for Fourier mode ``s`` on a discrete ``N``-cell ring.
+
+
+   .. py:attribute:: n_cells
+      :type:  int
+
+
+   .. py:attribute:: mode_s
+      :type:  int
+
+
+   .. py:attribute:: spread
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: laplacian_u
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: in_golden_field
+      :type:  bool
+
+
+   .. py:attribute:: field_label
+      :type:  str
+
+
+.. py:class:: TuringRegime
+
+   One of Turing's six asymptotic dynamical regimes (a)–(f) (§§ 7–9).
+
+
+   .. py:attribute:: code
+      :type:  str
+
+
+   .. py:attribute:: name
+      :type:  str
+
+
+   .. py:attribute:: oscillatory
+      :type:  bool
+
+
+   .. py:attribute:: wavelength_character
+      :type:  str
+
+
+   .. py:attribute:: algebraic_condition
+      :type:  str
+
+
+   .. py:attribute:: biological_example
+      :type:  str
+
+
+.. py:class:: TwoCellInstability
+
+   Exact symbolic solution of a two-cell linear reaction-diffusion system.
+
+
+   .. py:attribute:: jacobian_homogeneous
+      :type:  sympy.Matrix
+
+
+   .. py:attribute:: homogeneous_trace
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: homogeneous_det
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: homogeneous_eigenvalues
+      :type:  tuple[sympy.Expr, sympy.Expr]
+
+
+   .. py:attribute:: diffusion_mu
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: diffusion_nu
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: critical_ratio
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: coupled_matrix
+      :type:  sympy.Matrix
+
+
+   .. py:attribute:: coupled_trace
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: coupled_det
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: coupled_eigenvalues
+      :type:  tuple[sympy.Expr, sympy.Expr]
+
+
+   .. py:attribute:: unstable_eigenvector
+      :type:  sympy.Matrix
+
+
+   .. py:attribute:: is_turing_unstable
+      :type:  bool
+
+
+.. py:function:: analyze_two_cell_system(a: sympy.Expr, b: sympy.Expr, c: sympy.Expr, d: sympy.Expr, mu: sympy.Expr, nu: sympy.Expr) -> TwoCellInstability
+
+   Compute exact homogeneous and coupled-mode spectra for a two-cell system.
+
+   In Turing's § 4 notation, the two cells exchange morphogens :math:`X, Y` at
+   rates :math:`\mu, \nu > 0`; the antisymmetric difference mode evolves under
+   :math:`M = J_0 - 2\operatorname{diag}(\mu, \nu)`.
+
+   :param a: Partial derivative :math:`\partial f/\partial X` (activator self-rate).
+   :param b: Partial derivative :math:`\partial f/\partial Y` (inhibitor effect on X).
+   :param c: Partial derivative :math:`\partial g/\partial X` (activator effect on Y).
+   :param d: Partial derivative :math:`\partial g/\partial Y` (inhibitor self-decay).
+   :param mu: Diffusion rate of morphogen X between the two cells.
+   :param nu: Diffusion rate of morphogen Y between the two cells.
+
+   :returns: Exact :class:`TwoCellInstability` containing symbolic eigenvalues,
+             critical diffusion ratio :math:`r_c`, and unstable eigenvector.
+
+
+.. py:function:: get_six_turing_regimes() -> tuple[TuringRegime, ...]
+
+   Return Turing's six asymptotic linear instability regimes (a)–(f) (§§ 7–9).
+
+
+.. py:function:: ring_dispersion_eigenvalues(a: sympy.Expr, b: sympy.Expr, c: sympy.Expr, d: sympy.Expr, mu: sympy.Expr, nu: sympy.Expr, u_val: sympy.Expr) -> tuple[sympy.Expr, sympy.Expr]
+
+   Return exact temporal eigenvalues :math:`(\lambda_+(U), \lambda_-(U))`.
+
+
+.. py:function:: ring_laplacian_spread(n_cells: int, mode_s: int) -> tuple[sympy.Expr, sympy.Expr]
+
+   Return exact Rational Trigonometry spread and discrete ring Laplacian :math:`U_s`.
+
+   For a ring of :math:`N` cells, Fourier mode :math:`s` has discrete Laplacian
+   eigenvalue :math:`-U_s` where
+
+   .. math::
+
+      \operatorname{spread}(\pi s / N) = \sin^2(\pi s / N),
+      \qquad
+      U_s = 4\sin^2(\pi s / N) = 2 - 2\cos(2\pi s / N).
+
+   :param n_cells: Positive integer number of cells :math:`N`.
+   :param mode_s: Integer Fourier mode index :math:`0 \le s \le N // 2`.
+
+   :returns: Tuple ``(spread, U_s)`` in exact symbolic form.
+
+
+.. py:function:: twenty_cell_ring_spectrum() -> tuple[RingMode, ...]
+
+   Compute exact symbolic spectrum for Turing's § 10 :math:`N = 20` cell ring.
+
+   Proves symbolically that all even modes plus :math:`s = 5` lie strictly in
+   :math:`\mathbb{Q}(\phi)` (:math:`U_0 = 0, U_2 = \phi^{-2}, U_4 = 3-\phi,
+   U_5 = 2, U_6 = \phi^2, U_8 = 2+\phi, U_{10} = 4`), while odd non-5 modes
+   lie in :math:`\mathbb{Q}(\phi, \sqrt{\phi+2})`.
+
+
+.. py:function:: verify_turing_two_cell_example() -> TwoCellInstability
+
+   Verify Turing's exact § 4 numerical two-cell instability over :math:`\mathbb{Q}`.
+
+   Parameters: :math:`a = 5, b = -6, c = 6, d = -7, \mu = 1/2, \nu = 9/2`.
+   Proves :math:`\lambda_0 = -1` (double root, stable), exact critical ratio
+   :math:`r_c = 49/25 = (7/5)^2`, and coupled eigenvalues :math:`\lambda_+ = +2`,
+   :math:`\lambda_- = -14` with unstable eigenvector :math:`(3, 1)^T`.
+
+
+.. py:data:: MATRIX_L
+   :type:  sympy.Matrix
+
+.. py:data:: MATRIX_Q
+   :type:  sympy.Matrix
+
+.. py:data:: MATRIX_R
+   :type:  sympy.Matrix
+
+.. py:class:: ParastichyState
+
+   Exact unimodular cylindrical lattice state with parastichy pair ``(m, n)``.
+
+
+   .. py:attribute:: step
+      :type:  int
+
+
+   .. py:attribute:: m
+      :type:  int
+
+
+   .. py:attribute:: n
+      :type:  int
+
+
+   .. py:attribute:: matrix
+      :type:  sympy.Matrix
+
+
+   .. py:attribute:: determinant
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: divergence_convergent
+      :type:  sympy.Rational
+
+
+   .. py:attribute:: golden_error_sign
+      :type:  int
+
+
+.. py:class:: TripleWaveResonanceProof
+
+   Symbolic verification of critical-circle triple-wave parastichy resonance.
+
+
+   .. py:attribute:: m_sym
+      :type:  sympy.Symbol
+
+
+   .. py:attribute:: n_sym
+      :type:  sympy.Symbol
+
+
+   .. py:attribute:: p_expr
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: wavevector_sum
+      :type:  sympy.Matrix
+
+
+   .. py:attribute:: equal_quadrance_condition
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: proved
+      :type:  bool
+
+
+.. py:function:: bravais_parastichy_matrix(word: str) -> sympy.Matrix
+
+   Build an exact :math:`SL(2, \mathbb{Z})` matrix from an ``'L'``/``'R'`` Stern–Brocot word.
+
+   :param word: String of ``'L'`` and ``'R'`` step characters.
+
+   :returns: Exact :math:`2 \times 2` integer matrix of determinant ``+1``.
+
+   :raises ValueError: If ``word`` contains any character other than ``'L'`` or ``'R'``.
+
+
+.. py:function:: fibonacci_parastichy_chain(steps: int = 10) -> tuple[ParastichyState, ...]
+
+   Generate the canonical Fibonacci parastichy transition chain via :math:`Q^k`.
+
+   Starts at :math:`(1, 2)` and advances through :math:`(2, 3), (3, 5), (5, 8),
+   (8, 13), (13, 21), (21, 34), (34, 55), (55, 89), \dots` with exact Cassini
+   determinant :math:`\det(Q^k) = (-1)^k` and exact rational divergence
+   convergents :math:`F_{k-1}/F_{k+1} \to \phi^{-2}`.
+
+   :param steps: Number of transitions to compute (default 10).
+
+   :returns: Tuple of exact :class:`ParastichyState` records.
+
+
+.. py:function:: prove_stern_brocot_isomorphism() -> bool
+
+   Verify symbolically that alternating ``LR`` words generate Fibonacci parastichies.
+
+   Proves :math:`\det(L) = \det(R) = 1`, :math:`Q^2 = R L`, and that
+   :math:`(R L)^k` generates exact even-step Fibonacci parastichy bases
+   :math:`(F_{2k+1}, F_{2k+2})` matching the Stern–Brocot golden path ``RLRL...``.
+
+
+.. py:function:: prove_triple_wave_resonance() -> TripleWaveResonanceProof
+
+   Prove that critical-circle triple-wave resonance enforces :math:`m + n = p`.
+
+   On a cylindrical shoot apex of circumference :math:`2\pi`, three morphogen
+   plane waves with integer azimuthal wavenumbers :math:`m, n, -p` and axial
+   wavenumbers :math:`\kappa_1, \kappa_2, \kappa_3` satisfy Turing's quadratic
+   nonlinear resonance :math:`\mathbf{k}_1 + \mathbf{k}_2 + \mathbf{k}_3 = \mathbf{0}`
+   if and only if :math:`p = m + n` and :math:`\kappa_3 = -(\kappa_1 + \kappa_2)`.
+   When all three wavevectors lie on the same Turing instability circle
+   :math:`|\mathbf{k}_j|^2 = k_c^2`, they form an exact equilateral triangle
+   (:math:`\mathbf{k}_1 \cdot \mathbf{k}_2 = -\frac{1}{2} k_c^2`, spread :math:`3/4`),
+   driving continuous Fibonacci transitions :math:`(m, n) \to (n, m+n)` as the
+   apex circumference grows.
+
+
+.. py:function:: reciprocal_flow_vectors(lattice_matrix: sympy.Matrix) -> tuple[sympy.Matrix, sympy.Matrix]
+
+   Compute exact reciprocal-lattice wavevectors ("flow vectors") for a 2D Bravais basis.
+
+   Given primitive lattice basis columns :math:`A = [\mathbf{a}_1, \mathbf{a}_2]`,
+   the dual reciprocal basis satisfies :math:`B^T A = I_2`, i.e. :math:`B = (A^{-1})^T`.
+
+   :param lattice_matrix: Invertible :math:`2 \times 2` exact symbolic matrix.
+
+   :returns: Tuple ``(k1, k2)`` of exact symbolic :math:`2 \times 1` reciprocal vectors.
+
+
+.. py:class:: SphericalHarmonicMode
+
+   Exact homogeneous harmonic polynomial on :math:`S^2` with symmetry metadata.
+
+
+   .. py:attribute:: key
+      :type:  str
+
+
+   .. py:attribute:: degree_l
+      :type:  int
+
+
+   .. py:attribute:: schoenflies
+      :type:  str
+
+
+   .. py:attribute:: field_name
+      :type:  str
+
+
+   .. py:attribute:: polynomial
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: laplacian_is_zero
+      :type:  bool
+
+
+   .. py:attribute:: haeckel_specimen
+      :type:  str
+
+
+   .. py:attribute:: turing_reference
+      :type:  str
+
+
+.. py:function:: get_platonic_harmonic_catalog() -> tuple[SphericalHarmonicMode, ...]
+
+   Return all five canonical exact spherical harmonic modes.
+
+
+.. py:function:: get_platonic_harmonic_mode(key: str) -> SphericalHarmonicMode
+
+   Return a single :class:`SphericalHarmonicMode` by key.
+
+
+.. py:function:: icosahedral_harmonic_l6() -> sympy.Expr
+
+   Construct the exact unique :math:`\ell = 6` icosahedral harmonic :math:`H_6(x, y, z)`.
+
+   Summing the zonal harmonic :math:`r^6 P_6(\mathbf{v}_j \cdot \mathbf{x}/(|\mathbf{v}_j| r))`
+   over the six antipodal pairs of icosahedral vertices
+   :math:`(0, \pm 1, \pm \phi), (\pm 1, \pm \phi, 0), (\pm \phi, 0, \pm 1)`
+   automatically guarantees :math:`\nabla^2 H_6 \equiv 0` AND full :math:`I_h`
+   invariance, then rescales cleanly by exact integer/golden factors so every
+   coefficient lies in :math:`\mathbb{Z}[\phi]`.
+
+
+.. py:function:: laplacian_3d(expr: sympy.Expr) -> sympy.Expr
+
+   Compute the exact 3D Laplacian :math:`\partial_{xx}+\partial_{yy}+\partial_{zz}`.
+
+
+.. py:function:: verify_icosahedral_invariance(poly_expr: sympy.Expr) -> bool
+
+   Verify symbolically that ``poly_expr`` is invariant under :math:`I_h` generators.
+
+
+.. py:data:: __version__
+   :value: '0.1.0'
+
+

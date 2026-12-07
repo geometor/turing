@@ -1,0 +1,199 @@
+src.geometor.turing.phyllotaxis_lattice
+=======================================
+
+.. py:module:: src.geometor.turing.phyllotaxis_lattice
+
+.. autoapi-nested-parse::
+
+   Exact symbolic :math:`SL(2, \mathbb{Z})` cylindrical phyllotaxis lattice engine.
+
+   Formalizes Alan Turing's posthumous *Morphogen Theory of Phyllotaxis* Part I
+   (*Geometrical and Descriptive Phyllotaxis*, King's College Archive ``AMT/C/25``),
+   Part II (``AMT/C/26``), and *Outline of the Development of the Daisy* (``AMT/C/24``):
+
+   - **Unimodular parastichy basis transitions**: exact generators
+     :math:`L = \begin{pmatrix} 1 & 0 \\ 1 & 1 \end{pmatrix}` and
+     :math:`R = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}` in :math:`SL(2, \mathbb{Z})`
+     — proving exact structural isomorphism with the Stern–Brocot / Farey tree in
+     ``geometor/trees``.
+   - **Fibonacci :math:`Q`-matrix transitions**: exact powers :math:`Q^k` generating
+     parastichy pairs :math:`(F_k, F_{k+1})` with Cassini determinant :math:`\det(Q^k) = (-1)^k`.
+   - **Reciprocal-lattice wavevectors ("flow vectors") and critical-circle
+     triple-wave resonance**: symbolic proof that nonlinear quadratic resonance
+     :math:`\mathbf{k}_1 + \mathbf{k}_2 + \mathbf{k}_3 = \mathbf{0}` on the Turing
+     instability circle enforces the Fibonacci parastichy addition rule
+     :math:`m + n = p`.
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.geometor.turing.phyllotaxis_lattice.PHI
+   src.geometor.turing.phyllotaxis_lattice.MATRIX_L
+   src.geometor.turing.phyllotaxis_lattice.MATRIX_R
+   src.geometor.turing.phyllotaxis_lattice.MATRIX_Q
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   src.geometor.turing.phyllotaxis_lattice.ParastichyState
+   src.geometor.turing.phyllotaxis_lattice.TripleWaveResonanceProof
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.geometor.turing.phyllotaxis_lattice.bravais_parastichy_matrix
+   src.geometor.turing.phyllotaxis_lattice.fibonacci_parastichy_chain
+   src.geometor.turing.phyllotaxis_lattice.reciprocal_flow_vectors
+   src.geometor.turing.phyllotaxis_lattice.prove_stern_brocot_isomorphism
+   src.geometor.turing.phyllotaxis_lattice.prove_triple_wave_resonance
+
+
+Module Contents
+---------------
+
+.. py:data:: PHI
+   :type:  sympy.Expr
+
+.. py:data:: MATRIX_L
+   :type:  sympy.Matrix
+
+.. py:data:: MATRIX_R
+   :type:  sympy.Matrix
+
+.. py:data:: MATRIX_Q
+   :type:  sympy.Matrix
+
+.. py:class:: ParastichyState
+
+   Exact unimodular cylindrical lattice state with parastichy pair ``(m, n)``.
+
+
+   .. py:attribute:: step
+      :type:  int
+
+
+   .. py:attribute:: m
+      :type:  int
+
+
+   .. py:attribute:: n
+      :type:  int
+
+
+   .. py:attribute:: matrix
+      :type:  sympy.Matrix
+
+
+   .. py:attribute:: determinant
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: divergence_convergent
+      :type:  sympy.Rational
+
+
+   .. py:attribute:: golden_error_sign
+      :type:  int
+
+
+.. py:class:: TripleWaveResonanceProof
+
+   Symbolic verification of critical-circle triple-wave parastichy resonance.
+
+
+   .. py:attribute:: m_sym
+      :type:  sympy.Symbol
+
+
+   .. py:attribute:: n_sym
+      :type:  sympy.Symbol
+
+
+   .. py:attribute:: p_expr
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: wavevector_sum
+      :type:  sympy.Matrix
+
+
+   .. py:attribute:: equal_quadrance_condition
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: proved
+      :type:  bool
+
+
+.. py:function:: bravais_parastichy_matrix(word: str) -> sympy.Matrix
+
+   Build an exact :math:`SL(2, \mathbb{Z})` matrix from an ``'L'``/``'R'`` Stern–Brocot word.
+
+   :param word: String of ``'L'`` and ``'R'`` step characters.
+
+   :returns: Exact :math:`2 \times 2` integer matrix of determinant ``+1``.
+
+   :raises ValueError: If ``word`` contains any character other than ``'L'`` or ``'R'``.
+
+
+.. py:function:: fibonacci_parastichy_chain(steps: int = 10) -> tuple[ParastichyState, ...]
+
+   Generate the canonical Fibonacci parastichy transition chain via :math:`Q^k`.
+
+   Starts at :math:`(1, 2)` and advances through :math:`(2, 3), (3, 5), (5, 8),
+   (8, 13), (13, 21), (21, 34), (34, 55), (55, 89), \dots` with exact Cassini
+   determinant :math:`\det(Q^k) = (-1)^k` and exact rational divergence
+   convergents :math:`F_{k-1}/F_{k+1} \to \phi^{-2}`.
+
+   :param steps: Number of transitions to compute (default 10).
+
+   :returns: Tuple of exact :class:`ParastichyState` records.
+
+
+.. py:function:: reciprocal_flow_vectors(lattice_matrix: sympy.Matrix) -> tuple[sympy.Matrix, sympy.Matrix]
+
+   Compute exact reciprocal-lattice wavevectors ("flow vectors") for a 2D Bravais basis.
+
+   Given primitive lattice basis columns :math:`A = [\mathbf{a}_1, \mathbf{a}_2]`,
+   the dual reciprocal basis satisfies :math:`B^T A = I_2`, i.e. :math:`B = (A^{-1})^T`.
+
+   :param lattice_matrix: Invertible :math:`2 \times 2` exact symbolic matrix.
+
+   :returns: Tuple ``(k1, k2)`` of exact symbolic :math:`2 \times 1` reciprocal vectors.
+
+
+.. py:function:: prove_stern_brocot_isomorphism() -> bool
+
+   Verify symbolically that alternating ``LR`` words generate Fibonacci parastichies.
+
+   Proves :math:`\det(L) = \det(R) = 1`, :math:`Q^2 = R L`, and that
+   :math:`(R L)^k` generates exact even-step Fibonacci parastichy bases
+   :math:`(F_{2k+1}, F_{2k+2})` matching the Stern–Brocot golden path ``RLRL...``.
+
+
+.. py:function:: prove_triple_wave_resonance() -> TripleWaveResonanceProof
+
+   Prove that critical-circle triple-wave resonance enforces :math:`m + n = p`.
+
+   On a cylindrical shoot apex of circumference :math:`2\pi`, three morphogen
+   plane waves with integer azimuthal wavenumbers :math:`m, n, -p` and axial
+   wavenumbers :math:`\kappa_1, \kappa_2, \kappa_3` satisfy Turing's quadratic
+   nonlinear resonance :math:`\mathbf{k}_1 + \mathbf{k}_2 + \mathbf{k}_3 = \mathbf{0}`
+   if and only if :math:`p = m + n` and :math:`\kappa_3 = -(\kappa_1 + \kappa_2)`.
+   When all three wavevectors lie on the same Turing instability circle
+   :math:`|\mathbf{k}_j|^2 = k_c^2`, they form an exact equilateral triangle
+   (:math:`\mathbf{k}_1 \cdot \mathbf{k}_2 = -\frac{1}{2} k_c^2`, spread :math:`3/4`),
+   driving continuous Fibonacci transitions :math:`(m, n) \to (n, m+n)` as the
+   apex circumference grows.
+
+

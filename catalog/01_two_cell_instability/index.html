@@ -1,0 +1,473 @@
+
+
+<!DOCTYPE html>
+<html lang="en" data-content_root="../../">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Two-Cell Diffusion-Driven Instability — Morphogenesis and Phyllotaxis • GEOMETOR</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <link rel="canonical" href="https://geometor.github.io/turing/catalog/01_two_cell_instability/" />
+  <meta name="description" content="Two identical cells coupled by linear diffusion of a slow activator X and a fast inhibitor Y can depart spontaneously from a homogeneously stable equilibrium (tr J₀ &lt; 0, det J₀ &gt; 0) whenever…" />
+  <meta property="og:site_name" content="GEOMETOR" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Two-Cell Diffusion-Driven Instability — Morphogenesis and Phyllotaxis • GEOMETOR" />
+  <meta property="og:description" content="Two identical cells coupled by linear diffusion of a slow activator X and a fast inhibitor Y can depart spontaneously from a homogeneously stable equilibrium (tr J₀ &lt; 0, det J₀ &gt; 0) whenever…" />
+  <meta property="og:url" content="https://geometor.github.io/turing/catalog/01_two_cell_instability/" />
+  <meta property="og:image" content="https://geometor.github.io/turing/_static/logo.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta property="og:image:alt" content="Morphogenesis and Phyllotaxis — GEOMETOR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Two-Cell Diffusion-Driven Instability — Morphogenesis and Phyllotaxis • GEOMETOR" />
+  <meta name="twitter:description" content="Two identical cells coupled by linear diffusion of a slow activator X and a fast inhibitor Y can depart spontaneously from a homogeneously stable equilibrium (tr J₀ &lt; 0, det J₀ &gt; 0) whenever…" />
+  <meta name="twitter:image" content="https://geometor.github.io/turing/_static/logo.png" />
+  <meta name="twitter:image:alt" content="Morphogenesis and Phyllotaxis — GEOMETOR" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=ea5fcf70" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/styles.css?v=b4642a73" />
+  <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css?v=4ae1632d" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/geometor-svg.css?v=3b7c6bb1" />
+  <link rel="stylesheet" href="../../_static/css/print.css" type="text/css" media="print" />
+  <link rel="icon" href="../../_static/favicon.ico" />
+</head>
+
+<body class="is-book-page book-theme-classical-serif">
+  <header>
+    <div class="logo">
+      <a href="../../index.html" title="Home">
+        <img src="../../_static/logo.png" class="logo" alt="GEOMETOR turing"/>
+        <div class="org-repo">
+          <span class="org">GEOMETOR</span>
+          <span class="sep" aria-hidden="true">&bull;</span>
+          <span class="repo">turing</span>
+        </div>
+      </a>
+    </div>
+    <nav aria-label="Header">
+      <input type="checkbox" id="nav-Header-toggle" >
+      <label for="nav-Header-toggle" >Header</label>
+      <ul>
+        <li>
+          <a href="../index.html" class="is-active" aria-selected="true" >Morphogenesis and Phyllotaxis</a>
+        </li>
+        <li>
+          <a href="../../persons.html"  >People</a>
+        </li>
+        <li>
+          <a href="../../bibliography.html"  >Bibliography</a>
+        </li>
+        <li>
+          <a href="../../about/index.html"  >About</a>
+        </li>
+        <li>
+          <a href="../../sources/index.html"  >Sources</a>
+        </li>
+        <li>
+          <a href="../../usage/index.html"  >Usage</a>
+        </li>
+        <li>
+          <a href="../../demos/index.html"  >Demos</a>
+        </li>
+        <li>
+          <a href="../../log/index.html"  >Log</a>
+        </li>
+        <li>
+          <a href="../../modules/index.html"  >Modules</a>
+        </li>
+      </ul>
+    </nav>
+    <div class="motto"></div>
+  </header>
+  <main class="book-main">
+    <article class="book-layout book-reading-pane" data-pagename="catalog/01_two_cell_instability/index" data-outline-src="../outline-data.js" data-outline-url="../outline.html">
+      <header class="book-header">
+        <div class="book-header-bar">
+          <nav class="book-breadcrumbs" aria-label="Breadcrumb">
+            <a class="book-section-home-link" href="../index.html">Morphogenesis and Phyllotaxis</a>
+            <span class="book-crumb-sep" aria-hidden="true">/</span>
+            <span class="book-crumb-current" aria-current="page">I. Two-Cell Instability</span>
+          </nav>
+        </div>
+        <div class="book-header-nav">
+          <div class="book-nav-prev">
+            <a class="book-nav-btn" href="../index.html" title="Morphogenesis and Phyllotaxis">&larr; <span class="nav-label">Prev</span></a>
+          </div>
+          <div class="book-nav-center">
+            <div class="book-nav-center-row">
+              <a class="book-outline-trigger" href="../outline.html" data-outline-toggle aria-expanded="false" aria-controls="book-outline-drawer" title="View full book outline">Outline</a>
+            </div>
+          </div>
+          <div class="book-nav-next">
+            <a class="book-nav-btn" href="../02_ring_spread_spectrum/index.html" title="Discrete Ring Spectrum and Golden Spreads"><span class="nav-label">Next</span> &rarr;</a>
+          </div>
+        </div>
+      </header>
+      <div class="content body book-content folio-book-page" role="main">
+        <section class="level-1" id="two-cell-diffusion-driven-instability">
+        <span id="turing-01"></span><h1>Two-Cell Diffusion-Driven Instability<a class="headerlink" href="#two-cell-diffusion-driven-instability" title="Link to this heading">¶</a></h1>
+        <div class="enunciation">Two identical cells coupled by linear diffusion of a slow activator X and a fast
+        inhibitor Y can depart spontaneously from a homogeneously stable equilibrium
+        (tr J₀ &lt; 0, det J₀ &gt; 0) whenever the diffusion ratio ν / μ exceeds the critical
+        threshold r_c = (7/5)² = 49/25; at μ = 1/2, ν = 9/2, the antisymmetric mode achieves
+        the exact integer growth rate λ₊ = +2 along the unstable eigenvector (3, 1)ᵀ.</div>
+        <figure class="photon-picture photon-svg">
+            <svg class="euclid-graphic geometor-svg turing-diagram" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" width="880" height="420" data-graphic-id="turing-two-cell-eigenmodes" data-svg-scope="s-2277d405">
+          <style>
+            svg[data-svg-scope="s-2277d405"] { --geom-canvas-bg: transparent; --geom-muted: #94a3b8; --geom-grid: rgba(148, 163, 184, 0.20); --geom-axis: #94a3b8; --geom-rose: #fb7185; --geom-panel-stroke: rgba(148, 163, 184, 0.28); --geom-font-mono: ui-monospace, SFMono-Regular, Menlo, monospace; font-family: var(--geom-font-sans) }
+            body.light-mode svg[data-svg-scope="s-2277d405"], [data-theme="light"] svg[data-svg-scope="s-2277d405"] { --geom-muted: #52525b; --geom-grid: rgba(82, 82, 91, 0.16); --geom-axis: #52525b; --geom-rose: #be123c; --geom-panel-stroke: rgba(82, 82, 91, 0.24) }
+            svg[data-svg-scope="s-2277d405"] body.light-mode .turing-diagram, svg[data-svg-scope="s-2277d405"] [data-theme="light"] .turing-diagram, svg[data-svg-scope="s-2277d405"] [data-geom-theme="light"] .turing-diagram { --geom-fg: #18181b; --geom-muted: #52525b; --geom-grid: rgba(82, 82, 91, 0.16); --geom-axis: #52525b; --geom-accent: #b07f10; --geom-accent-bg: rgba(176, 127, 16, 0.14); --geom-assert: #15803d; --geom-assert-bg: rgba(21, 128, 61, 0.12); --geom-coincide: #0284c7; --geom-rose: #be123c; --geom-panel-stroke: rgba(82, 82, 91, 0.24); --geom-point-stroke: #ffffff }
+            svg[data-svg-scope="s-2277d405"] .title { fill: var(--geom-fg); font-size: 14px; font-weight: 700 }
+            svg[data-svg-scope="s-2277d405"] .subtitle { fill: var(--geom-muted); font-size: 11px }
+            svg[data-svg-scope="s-2277d405"] .tick-label { fill: var(--geom-muted); font-family: var(--geom-font-mono); font-size: 10.5px }
+            svg[data-svg-scope="s-2277d405"] .note-label { fill: var(--geom-fg); font-family: var(--geom-font-mono); font-size: 11px; font-weight: 600 }
+            svg[data-svg-scope="s-2277d405"] .gold-label { fill: var(--geom-accent); font-family: var(--geom-font-mono); font-size: 11px; font-weight: 700 }
+            svg[data-svg-scope="s-2277d405"] .green-label { fill: var(--geom-assert); font-family: var(--geom-font-mono); font-size: 11px; font-weight: 700 }
+            svg[data-svg-scope="s-2277d405"] .cyan-label { fill: var(--geom-coincide); font-family: var(--geom-font-mono); font-size: 11px; font-weight: 600 }
+          </style>
+          <defs>
+            <marker id="turing-arrow-gold" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+              <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--geom-accent)"/>
+            </marker>
+          </defs>
+          <g data-layer="graphics" id="graphics">
+            <rect x="64" y="62" width="344" height="290" rx="4" fill="none" stroke="var(--geom-panel-stroke)" stroke-width="1"/>
+            <rect x="492" y="62" width="336" height="290" rx="4" fill="none" stroke="var(--geom-panel-stroke)" stroke-width="1"/>
+            <path d="M 72.60 236 L 72.60 217.90 L 76.90 204.34 L 81.20 193.83 L 85.50 185.25 L 89.80 178.03 L 94.10 171.82 L 98.40 166.40 L 102.70 161.62 L 107 157.38 L 111.30 153.58 L 115.60 150.16 L 119.90 147.08 L 124.20 144.29 L 128.50 141.75 L 132.80 139.44 L 137.10 137.34 L 141.40 135.43 L 145.70 133.68 L 150 132.09 L 154.30 130.64 L 158.60 129.32 L 162.90 128.12 L 167.20 127.03 L 171.50 126.04 L 175.80 125.15 L 180.10 124.35 L 184.40 123.63 L 188.70 122.99 L 193 122.42 L 197.30 121.93 L 201.60 121.49 L 205.90 121.12 L 210.20 120.81 L 214.50 120.55 L 218.80 120.35 L 223.10 120.19 L 227.40 120.08 L 231.70 120.02 L 236 120 L 240.30 120.02 L 244.60 120.08 L 248.90 120.18 L 253.20 120.31 L 257.50 120.47 L 261.80 120.67 L 266.10 120.90 L 270.40 121.16 L 274.70 121.45 L 279 121.77 L 283.30 122.11 L 287.60 122.48 L 291.90 122.87 L 296.20 123.29 L 300.50 123.73 L 304.80 124.19 L 309.10 124.67 L 313.40 125.18 L 317.70 125.70 L 322 126.25 L 326.30 126.81 L 330.60 127.39 L 334.90 127.99 L 339.20 128.60 L 343.50 129.23 L 347.80 129.88 L 352.10 130.54 L 356.40 131.22 L 360.70 131.91 L 365 132.61 L 369.30 133.33 L 373.60 134.06 L 377.90 134.81 L 382.20 135.56 L 386.50 136.33 L 390.80 137.11 L 395.10 137.91 L 399.40 138.71 L 403.70 139.53 L 408 140.35 L 408 236 Z" fill="var(--geom-assert-bg)" stroke="none"/>
+          </g>
+          <g data-layer="highlights" id="highlights">
+            <circle cx="236" cy="120" r="10" fill="var(--geom-accent-bg)" stroke="var(--geom-accent)" stroke-width="1.4"/>
+            <line x1="236" y1="236" x2="236" y2="120" stroke="var(--geom-accent)" stroke-width="1.3" stroke-dasharray="4 3"/>
+          </g>
+          <g data-layer="elements" id="elements">
+            <line x1="64" y1="62" x2="64" y2="352" stroke="var(--geom-grid)" stroke-width="1"/>
+            <line x1="150" y1="62" x2="150" y2="352" stroke="var(--geom-grid)" stroke-width="1"/>
+            <line x1="236" y1="62" x2="236" y2="352" stroke="var(--geom-grid)" stroke-width="1"/>
+            <line x1="322" y1="62" x2="322" y2="352" stroke="var(--geom-grid)" stroke-width="1"/>
+            <line x1="408" y1="62" x2="408" y2="352" stroke="var(--geom-grid)" stroke-width="1"/>
+            <line x1="64" y1="352" x2="408" y2="352" stroke="var(--geom-grid)" stroke-width="1"/>
+            <line x1="64" y1="294" x2="408" y2="294" stroke="var(--geom-grid)" stroke-width="1"/>
+            <line x1="64" y1="236" x2="408" y2="236" stroke="var(--geom-axis)" stroke-width="1.4"/>
+            <line x1="64" y1="178" x2="408" y2="178" stroke="var(--geom-grid)" stroke-width="1"/>
+            <line x1="64" y1="120" x2="408" y2="120" stroke="var(--geom-grid)" stroke-width="1"/>
+            <line x1="64" y1="62" x2="408" y2="62" stroke="var(--geom-grid)" stroke-width="1"/>
+            <path d="M 64 294 L 68.30 237.45 L 72.60 217.90 L 76.90 204.34 L 81.20 193.83 L 85.50 185.25 L 89.80 178.03 L 94.10 171.82 L 98.40 166.40 L 102.70 161.62 L 107 157.38 L 111.30 153.58 L 115.60 150.16 L 119.90 147.08 L 124.20 144.29 L 128.50 141.75 L 132.80 139.44 L 137.10 137.34 L 141.40 135.43 L 145.70 133.68 L 150 132.09 L 154.30 130.64 L 158.60 129.32 L 162.90 128.12 L 167.20 127.03 L 171.50 126.04 L 175.80 125.15 L 180.10 124.35 L 184.40 123.63 L 188.70 122.99 L 193 122.42 L 197.30 121.93 L 201.60 121.49 L 205.90 121.12 L 210.20 120.81 L 214.50 120.55 L 218.80 120.35 L 223.10 120.19 L 227.40 120.08 L 231.70 120.02 L 236 120 L 240.30 120.02 L 244.60 120.08 L 248.90 120.18 L 253.20 120.31 L 257.50 120.47 L 261.80 120.67 L 266.10 120.90 L 270.40 121.16 L 274.70 121.45 L 279 121.77 L 283.30 122.11 L 287.60 122.48 L 291.90 122.87 L 296.20 123.29 L 300.50 123.73 L 304.80 124.19 L 309.10 124.67 L 313.40 125.18 L 317.70 125.70 L 322 126.25 L 326.30 126.81 L 330.60 127.39 L 334.90 127.99 L 339.20 128.60 L 343.50 129.23 L 347.80 129.88 L 352.10 130.54 L 356.40 131.22 L 360.70 131.91 L 365 132.61 L 369.30 133.33 L 373.60 134.06 L 377.90 134.81 L 382.20 135.56 L 386.50 136.33 L 390.80 137.11 L 395.10 137.91 L 399.40 138.71 L 403.70 139.53 L 408 140.35" fill="none" stroke="var(--geom-assert)" stroke-width="2.6" stroke-linecap="round"/>
+            <line x1="502" y1="207" x2="818" y2="207" stroke="var(--geom-grid)" stroke-width="1.2"/>
+            <line x1="660" y1="72" x2="660" y2="342" stroke="var(--geom-grid)" stroke-width="1.2"/>
+            <path d="M 603.39 329.16 L 606.90 314.14 L 609.56 301.26 L 611.44 290.24 L 612.61 280.86 L 613.12 272.90 L 613.00 266.20 L 612.30 260.59 L 611.04 255.96 L 609.22 252.19 L 606.86 249.19 L 603.95 246.87 L 600.49 245.19 L 596.45 244.07 L 591.83 243.48 L 586.59 243.38 L 580.69 243.75 L 574.11 244.56 L 566.78 245.81 L 558.67 247.47 L 549.70 249.57 L 539.81 252.09 L 528.92 255.04 L 516.94 258.45" fill="none" stroke="var(--geom-muted)" stroke-width="1.15" stroke-dasharray="3 3" opacity="0.72"/>
+            <path d="M 688.40 78.25 L 680.86 96.76 L 673.98 112.90 L 667.64 127.01 L 661.73 139.37 L 656.16 150.22 L 650.82 159.78 L 645.65 168.25 L 640.58 175.78 L 635.52 182.52 L 630.42 188.60 L 625.22 194.12 L 619.84 199.19 L 614.25 203.90 L 608.37 208.32 L 602.15 212.53 L 595.52 216.58 L 588.43 220.54 L 580.81 224.47 L 572.58 228.41 L 563.69 232.41 L 554.05 236.52 L 543.57 240.79 L 532.18 245.26 L 519.77 249.98" fill="none" stroke="var(--geom-muted)" stroke-width="1.15" stroke-dasharray="3 3" opacity="0.72"/>
+            <path d="M 631.60 335.75 L 639.14 317.24 L 646.02 301.10 L 652.36 286.99 L 658.27 274.63 L 663.84 263.78 L 669.18 254.22 L 674.35 245.75 L 679.42 238.22 L 684.48 231.48 L 689.58 225.40 L 694.78 219.88 L 700.16 214.81 L 705.75 210.10 L 711.63 205.68 L 717.85 201.47 L 724.48 197.42 L 731.57 193.46 L 739.19 189.53 L 747.42 185.59 L 756.31 181.59 L 765.95 177.48 L 776.43 173.21 L 787.82 168.74 L 800.23 164.02" fill="none" stroke="var(--geom-muted)" stroke-width="1.15" stroke-dasharray="3 3" opacity="0.72"/>
+            <path d="M 716.61 84.84 L 713.10 99.86 L 710.44 112.74 L 708.56 123.76 L 707.39 133.14 L 706.88 141.10 L 707.00 147.80 L 707.70 153.41 L 708.96 158.04 L 710.78 161.81 L 713.14 164.81 L 716.05 167.13 L 719.51 168.81 L 723.55 169.93 L 728.17 170.52 L 733.41 170.62 L 739.31 170.25 L 745.89 169.44 L 753.22 168.19 L 761.33 166.53 L 770.30 164.43 L 780.19 161.91 L 791.08 158.96 L 803.06 155.55" fill="none" stroke="var(--geom-muted)" stroke-width="1.15" stroke-dasharray="3 3" opacity="0.72"/>
+            <line x1="624" y1="315" x2="696" y2="99" stroke="var(--geom-coincide)" stroke-width="2.2"/>
+            <line x1="552" y1="243" x2="768" y2="171" stroke="var(--geom-accent)" stroke-width="2.8" marker-end="url(#turing-arrow-gold)"/>
+          </g>
+          <g data-layer="points" id="points">
+            <circle cx="64" cy="294" r="4.8" fill="var(--geom-coincide)" stroke="var(--geom-point-stroke)" stroke-width="1.8"/>
+            <circle cx="236" cy="120" r="5.5" fill="var(--geom-accent)" stroke="var(--geom-point-stroke)" stroke-width="1.8"/>
+            <circle cx="408" cy="140.35" r="4.2" fill="var(--geom-assert)" stroke="var(--geom-point-stroke)" stroke-width="1.6"/>
+            <circle cx="660" cy="207" r="4.5" fill="var(--geom-fg)" stroke="var(--geom-point-stroke)" stroke-width="1.6"/>
+            <circle cx="768" cy="171" r="5.0" fill="var(--geom-accent)" stroke="var(--geom-point-stroke)" stroke-width="1.6"/>
+            <circle cx="696" cy="99" r="4.5" fill="var(--geom-coincide)" stroke="var(--geom-point-stroke)" stroke-width="1.6"/>
+          </g>
+          <g data-layer="labels" id="labels">
+            <text x="64" y="30" class="title">Dispersion Curve λ₊(U) — Turing § 4</text>
+            <text x="64" y="48" class="subtitle">a = 5, b = −6, c = 6, d = −7 · μ = 1/2, ν = 9/2 (ν/μ = 9 &gt; r_c = 49/25)</text>
+            <text x="492" y="30" class="title">Antisymmetric Mode Phase Portrait (U = 2)</text>
+            <text x="492" y="48" class="subtitle">M = J₀ − 2 diag(μ, ν) · eigenvalues λ₊ = +2, λ₋ = −14</text>
+            <text x="64" y="370" text-anchor="middle" class="tick-label">0</text>
+            <text x="150" y="370" text-anchor="middle" class="tick-label">1</text>
+            <text x="236" y="370" text-anchor="middle" class="tick-label">2</text>
+            <text x="322" y="370" text-anchor="middle" class="tick-label">3</text>
+            <text x="408" y="370" text-anchor="middle" class="tick-label">4</text>
+            <text x="54" y="356" text-anchor="end" class="tick-label">-2</text>
+            <text x="54" y="298" text-anchor="end" class="tick-label">-1</text>
+            <text x="54" y="240" text-anchor="end" class="tick-label">0</text>
+            <text x="54" y="182" text-anchor="end" class="tick-label">+1</text>
+            <text x="54" y="124" text-anchor="end" class="tick-label">+2</text>
+            <text x="54" y="66" text-anchor="end" class="tick-label">+3</text>
+            <text x="236" y="390" text-anchor="middle" class="note-label">Discrete Laplacian Eigenvalue U</text>
+            <text x="74" y="310" class="cyan-label">(0, −1) stable</text>
+            <text x="236" y="104" text-anchor="middle" class="gold-label">max (U*=2, λ₊=+2)</text>
+            <text x="298" y="222" class="green-label">unstable band</text>
+            <text x="814" y="199" text-anchor="end" class="tick-label">ΔX</text>
+            <text x="668" y="84" class="tick-label">ΔY</text>
+            <text x="770" y="193" text-anchor="end" class="gold-label">v₊ = (3, 1)ᵀ [λ₊ = +2]</text>
+            <text x="686" y="103" text-anchor="end" class="cyan-label">v₋ = (1, 3)ᵀ [λ₋ = −14]</text>
+            <text x="660" y="390" text-anchor="middle" class="note-label">Spontaneous Symmetry Breaking Along (3, 1)ᵀ</text>
+          </g>
+        </svg>
+        </figure>
+        <section class="level-2" id="catalog-provenance">
+        <h2>Catalog Provenance<a class="headerlink" href="#catalog-provenance" title="Link to this heading">¶</a></h2>
+        <table class="docutils align-default">
+        <colgroup>
+        <col style="width: 26.0%" />
+        <col style="width: 74.0%" />
+        </colgroup>
+        <tbody>
+        <tr class="row-odd"><td><p><strong>Catalog ID</strong></p></td>
+        <td><p><code class="docutils literal notranslate"><span class="pre">TURING-01</span></code></p></td>
+        </tr>
+        <tr class="row-even"><td><p><strong>External Witness</strong></p></td>
+        <td><p><a class="reference internal" href="../../bibliography.html#cite-turing-1952"><span class="std std-ref">[turing:1952] The Chemical Basis of Morphogenesis</span></a>, § 4 (<a class="reference external" href="https://doi.org/10.1098/rstb.1952.0012">DOI: 10.1098/rstb.1952.0012</a>) · <a class="reference internal" href="../../sources/royal-society-1952.html#source-royal-society-1952"><span class="std std-ref">The Chemical Basis of Morphogenesis (Royal Society, 1952)</span></a></p></td>
+        </tr>
+        <tr class="row-odd"><td><p><strong>Algebraic Field</strong></p></td>
+        <td><p><span class="math notranslate nohighlight">\(\mathbb{Q}\)</span> (exact rational arithmetic; zero floating-point atoms)</p></td>
+        </tr>
+        <tr class="row-even"><td><p><strong>Exact SymPy Validator</strong></p></td>
+        <td><p><code class="xref py py-func docutils literal notranslate"><span class="pre">geometor.turing.morphogenesis.verify_turing_two_cell_example()</span></code></p></td>
+        </tr>
+        <tr class="row-odd"><td><p><strong>GEOMETOR Concordance</strong></p></td>
+        <td><p><a class="reference external" href="https://geometor.github.io/thompson/">geometor/thompson</a>, <a class="reference external" href="https://geometor.github.io/wildberger/">geometor/wildberger</a></p></td>
+        </tr>
+        </tbody>
+        </table>
+        </section>
+        <section class="level-2" id="mathematical-formulation">
+        <h2>Mathematical Formulation<a class="headerlink" href="#mathematical-formulation" title="Link to this heading">¶</a></h2>
+        <p>Consider two adjacent cells holding concentrations <span class="math notranslate nohighlight">\((X_1, Y_1)\)</span> and <span class="math notranslate nohighlight">\((X_2, Y_2)\)</span>
+        of two interacting chemical substances—an activator <span class="math notranslate nohighlight">\(X\)</span> and an inhibitor <span class="math notranslate nohighlight">\(Y\)</span>
+        (<a class="term-ref glossary-term" id="occ-term-morphogen-1" href="../../glossary.html#term-morphogen" data-term="morphogen" title="Glossary: The exact threshold ratio r_c = (\nu / \mu)_c of inhibitor-to-activator diffusion rates above which a homogeneously stable two-morphogen…">Morphogen</a>)—near a spatially uniform equilibrium <span class="math notranslate nohighlight">\((X^*, Y^*)\)</span>. Writing
+        <span class="math notranslate nohighlight">\(x_i = X_i - X^*\)</span> and <span class="math notranslate nohighlight">\(y_i = Y_i - Y^*\)</span>, linearization yields the coupled
+        reaction-diffusion system with intercellular diffusion rates <span class="math notranslate nohighlight">\(\mu, \nu &gt; 0\)</span>:</p>
+        <div class="math notranslate nohighlight">
+        \[\begin{split}\frac{d}{dt}\begin{pmatrix} x_1 \\ y_1 \end{pmatrix}
+        = J_0 \begin{pmatrix} x_1 \\ y_1 \end{pmatrix}
+        + \begin{pmatrix} \mu(x_2 - x_1) \\ \nu(y_2 - y_1) \end{pmatrix},
+        \qquad
+        \frac{d}{dt}\begin{pmatrix} x_2 \\ y_2 \end{pmatrix}
+        = J_0 \begin{pmatrix} x_2 \\ y_2 \end{pmatrix}
+        + \begin{pmatrix} \mu(x_1 - x_2) \\ \nu(y_1 - y_2) \end{pmatrix}.\end{split}\]</div>
+        <p>Change basis into the symmetric sum <span class="math notranslate nohighlight">\(\mathbf{s} = (x_1 + x_2, y_1 + y_2)^T\)</span> and
+        the antisymmetric difference <span class="math notranslate nohighlight">\(\mathbf{u} = (x_1 - x_2, y_1 - y_2)^T\)</span>. The four-dimensional
+        system decouples identically into two independent <span class="math notranslate nohighlight">\(2 \times 2\)</span> blocks:</p>
+        <div class="math notranslate nohighlight">
+        \[\begin{split}\dot{\mathbf{s}} = J_0 \mathbf{s},
+        \qquad
+        \dot{\mathbf{u}} = M \mathbf{u},
+        \qquad
+        M = J_0 - 2 \operatorname{diag}(\mu, \nu)
+        = \begin{pmatrix} a - 2\mu &amp; b \\ c &amp; d - 2\nu \end{pmatrix}.\end{split}\]</div>
+        <p>Because <span class="math notranslate nohighlight">\(U = 2\)</span> is the sole nontrivial eigenvalue of the two-node discrete Laplacian
+        (compare <a class="reference internal" href="../02_ring_spread_spectrum/index.html#turing-02"><span class="std std-ref">Discrete Ring Spectrum and Golden Spreads</span></a>), any spatial differentiation between the two cells is governed
+        entirely by the eigenvalues of <span class="math notranslate nohighlight">\(M\)</span>.</p>
+        </section>
+        <section class="level-2" id="exact-critical-diffusion-ratio">
+        <h2>Exact Critical Diffusion Ratio<a class="headerlink" href="#exact-critical-diffusion-ratio" title="Link to this heading">¶</a></h2>
+        <p>For a general Laplacian parameter <span class="math notranslate nohighlight">\(U \ge 0\)</span> and diffusion ratio <span class="math notranslate nohighlight">\(r = \nu / \mu\)</span>,
+        the coupled Jacobian <span class="math notranslate nohighlight">\(M(U) = J_0 - U \operatorname{diag}(\mu, \nu)\)</span> has trace
+        <span class="math notranslate nohighlight">\(\operatorname{tr} M(U) = (a + d) - (\mu + \nu)U &lt; 0\)</span> whenever the homogeneous cell
+        is stable (<span class="math notranslate nohighlight">\(a + d &lt; 0\)</span>). Consequently, a real positive eigenvalue can arise only when
+        <span class="math notranslate nohighlight">\(\det M(U) &lt; 0\)</span>:</p>
+        <div class="math notranslate nohighlight">
+        \[\det M(U) = \mu\nu U^2 - (a\nu + d\mu) U + \det J_0.\]</div>
+        <p>Minimizing this upward-opening quadratic over <span class="math notranslate nohighlight">\(U &gt; 0\)</span> gives the exact tangency
+        condition for the <a class="term-ref glossary-term" id="occ-term-critical-diffusion-ratio-1" href="../../glossary.html#term-critical-diffusion-ratio" data-term="critical-diffusion-ratio" title="Glossary: The exact threshold ratio r_c = (\nu / \mu)_c of inhibitor-to-activator diffusion rates above which a homogeneously stable two-morphogen…">Critical Diffusion Ratio</a> <span class="math notranslate nohighlight">\(r_c = (\nu/\mu)_c\)</span>:</p>
+        <div class="math notranslate nohighlight">
+        \[(a r_c + d)^2 = 4 r_c \det J_0, \qquad a r_c + d &gt; 0.\]</div>
+        <p>For <a class="reference internal" href="../../persons.html#person-turing"><span class="std std-ref">Alan Mathison Turing</span></a>’s canonical § 4 parameters <span class="math notranslate nohighlight">\(a = 5, b = -6, c = 6, d = -7\)</span>:</p>
+        <ol class="arabic">
+        <li><p><strong>Homogeneous stability</strong>: <span class="math notranslate nohighlight">\(\operatorname{tr} J_0 = 5 - 7 = -2 &lt; 0\)</span> and
+        <span class="math notranslate nohighlight">\(\det J_0 = (5)(-7) - (-6)(6) = +1 &gt; 0\)</span>, giving the repeated stable root
+        <span class="math notranslate nohighlight">\(\lambda_0 = -1\)</span> (algebraic multiplicity 2).</p></li>
+        <li><p><strong>Critical threshold</strong>: <span class="math notranslate nohighlight">\((5 r_c - 7)^2 = 4 r_c\)</span> simplifies to
+        <span class="math notranslate nohighlight">\(25 r_c^2 - 74 r_c + 49 = (25 r_c - 49)(r_c - 1) = 0\)</span>. Since
+        <span class="math notranslate nohighlight">\(5(1) - 7 = -2 &lt; 0\)</span> is excluded, the unique physical threshold is the exact
+        rational square</p>
+        <div class="math notranslate nohighlight">
+        \[r_c = \frac{49}{25} = \left(\frac{7}{5}\right)^2.\]</div>
+        </li>
+        <li><p><strong>Coupled instability and global dispersion peak</strong>: Setting <span class="math notranslate nohighlight">\(\mu = \tfrac{1}{2}\)</span>
+        and <span class="math notranslate nohighlight">\(\nu = \tfrac{9}{2}\)</span> yields <span class="math notranslate nohighlight">\(\nu / \mu = 9 &gt; \frac{49}{25}\)</span> and</p>
+        <div class="math notranslate nohighlight">
+        \[\begin{split}M = \begin{pmatrix} 4 &amp; -6 \\ 6 &amp; -16 \end{pmatrix},
+        \qquad
+        \operatorname{tr} M = -12,
+        \qquad
+        \det M = -28.\end{split}\]</div>
+        <p>Its characteristic polynomial <span class="math notranslate nohighlight">\(\lambda^2 + 12\lambda - 28 = (\lambda - 2)(\lambda + 14) = 0\)</span>
+        factors over <span class="math notranslate nohighlight">\(\mathbb{Z}\)</span> with exact eigenvalues <span class="math notranslate nohighlight">\(\lambda_+ = +2\)</span> and
+        <span class="math notranslate nohighlight">\(\lambda_- = -14\)</span>. Solving <span class="math notranslate nohighlight">\((M - 2 I)\mathbf{v}_+ = \mathbf{0}\)</span> and
+        <span class="math notranslate nohighlight">\((M + 14 I)\mathbf{v}_- = \mathbf{0}\)</span> gives the symmetric eigenbasis</p>
+        <div class="math notranslate nohighlight">
+        \[\begin{split}\mathbf{v}_+ = \begin{pmatrix} 3 \\ 1 \end{pmatrix} \quad (\lambda_+ = +2),
+        \qquad
+        \mathbf{v}_- = \begin{pmatrix} 1 \\ 3 \end{pmatrix} \quad (\lambda_- = -14).\end{split}\]</div>
+        <p>Differentiating <span class="math notranslate nohighlight">\(\lambda^2 + (2 + 5U)\lambda + (\tfrac{9}{4}U^2 - 19U + 1) = 0\)</span>
+        implicitly with respect to <span class="math notranslate nohighlight">\(U\)</span> gives <span class="math notranslate nohighlight">\((2\lambda + 2 + 5U)\lambda' + 5\lambda + \tfrac{9}{2}U - 19 = 0\)</span>;
+        at <span class="math notranslate nohighlight">\((U, \lambda) = (2, 2)\)</span>, <span class="math notranslate nohighlight">\(5(2) + \tfrac{9}{2}(2) - 19 = 0\)</span>, proving that
+        <span class="math notranslate nohighlight">\((U^*, \lambda_+^*) = (2, +2)\)</span> is the exact global maximum of the dispersion curve.</p>
+        </li>
+        </ol>
+        </section>
+        <section class="level-2" id="machine-verified-exact-symbolic-invariants">
+        <h2>Machine-Verified Exact Symbolic Invariants<a class="headerlink" href="#machine-verified-exact-symbolic-invariants" title="Link to this heading">¶</a></h2>
+        <table class="docutils align-default">
+        <colgroup>
+        <col style="width: 40.0%" />
+        <col style="width: 60.0%" />
+        </colgroup>
+        <thead>
+        <tr class="row-odd"><th class="head"><p>Invariant</p></th>
+        <th class="head"><p>Exact Symbolic Value (<code class="docutils literal notranslate"><span class="pre">geometor.turing.morphogenesis</span></code>)</p></th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr class="row-even"><td><p>Homogeneous Jacobian <span class="math notranslate nohighlight">\(J_0\)</span></p></td>
+        <td><p><span class="math notranslate nohighlight">\(\begin{pmatrix} 5 &amp; -6 \\ 6 &amp; -7 \end{pmatrix}\)</span></p></td>
+        </tr>
+        <tr class="row-odd"><td><p>Homogeneous spectrum <span class="math notranslate nohighlight">\((\lambda_{0,1}, \lambda_{0,2})\)</span></p></td>
+        <td><p><span class="math notranslate nohighlight">\((-1,\; -1)\)</span> (double root, asymptotically stable)</p></td>
+        </tr>
+        <tr class="row-even"><td><p>Critical diffusion ratio <span class="math notranslate nohighlight">\(r_c = (\nu / \mu)_c\)</span></p></td>
+        <td><p><span class="math notranslate nohighlight">\(\dfrac{49}{25} = \left(\dfrac{7}{5}\right)^2\)</span></p></td>
+        </tr>
+        <tr class="row-odd"><td><p>Antisymmetric matrix <span class="math notranslate nohighlight">\(M = J_0 - 2\operatorname{diag}(\tfrac{1}{2}, \tfrac{9}{2})\)</span></p></td>
+        <td><p><span class="math notranslate nohighlight">\(\begin{pmatrix} 4 &amp; -6 \\ 6 &amp; -16 \end{pmatrix}\)</span></p></td>
+        </tr>
+        <tr class="row-even"><td><p>Coupled spectrum <span class="math notranslate nohighlight">\((\lambda_+, \lambda_-)\)</span></p></td>
+        <td><p><span class="math notranslate nohighlight">\((+2,\; -14)\)</span> (<a class="term-ref glossary-term" id="occ-term-diffusion-driven-instability-1" href="../../glossary.html#term-diffusion-driven-instability" data-term="diffusion-driven-instability" title="Glossary: The exact threshold ratio r_c = (\nu / \mu)_c of inhibitor-to-activator diffusion rates above which a homogeneously stable two-morphogen…">Diffusion-Driven Instability</a>)</p></td>
+        </tr>
+        <tr class="row-odd"><td><p>Unstable eigenvector <span class="math notranslate nohighlight">\(\mathbf{v}_+\)</span></p></td>
+        <td><p><span class="math notranslate nohighlight">\(\begin{pmatrix} 3 \\ 1 \end{pmatrix}\)</span></p></td>
+        </tr>
+        </tbody>
+        </table>
+        </section>
+        </section>
+
+      </div>
+      <footer class="book-footer">
+        <div class="book-footer-ornament">&#10086;</div>
+        <div class="book-footer-nav">
+          <div class="book-nav-prev">
+            <a class="book-nav-btn" href="../index.html" title="Morphogenesis and Phyllotaxis">&larr; <span class="nav-label">Prev</span></a>
+          </div>
+          <div class="book-nav-center">
+            <div class="book-nav-center-row">
+              <a class="book-toc-link" href="../index.html">Morphogenesis and Phyllotaxis</a>
+              <span class="book-track-sep">&middot;</span>
+              <a class="book-toc-link book-outline-footer-link" href="../outline.html" data-outline-toggle>Outline</a>
+            </div>
+          </div>
+          <div class="book-nav-next">
+            <a class="book-nav-btn" href="../02_ring_spread_spectrum/index.html" title="Discrete Ring Spectrum and Golden Spreads"><span class="nav-label">Next</span> &rarr;</a>
+          </div>
+        </div>
+      </footer>
+      <div class="book-outline-backdrop" data-outline-close hidden></div>
+      <aside id="book-outline-drawer" class="book-outline-drawer" aria-label="Full Book Outline" hidden>
+        <div class="book-outline-drawer-header">
+          <div class="book-outline-drawer-heading">
+            <span class="book-outline-drawer-kicker">Book Outline</span>
+            <strong class="book-outline-drawer-title">Morphogenesis and Phyllotaxis</strong>
+          </div>
+          <div class="book-outline-drawer-actions">
+            <a class="book-outline-fullpage-link" href="../outline.html" title="Open full-page outline">Full Page &nearr;</a>
+            <button type="button" class="book-outline-close-btn" data-outline-close aria-label="Close outline">&times;</button>
+          </div>
+        </div>
+        <div class="book-outline-controls">
+          <input type="search" class="book-outline-search" placeholder="Filter sections, chapters, propositions..." aria-label="Filter book outline" />
+          <div class="book-outline-btn-group">
+            <button type="button" class="book-outline-ctrl-btn" data-outline-expand>Expand all</button>
+            <button type="button" class="book-outline-ctrl-btn" data-outline-collapse>Collapse all</button>
+          </div>
+        </div>
+        <nav class="book-outline-drawer-body" aria-label="Complete Book Hierarchy"></nav>
+      </aside>
+    </article>
+  </main>
+  <div class="asides">
+    <aside class="aside-search">
+      <h3>Search</h3>
+      <div id="searchbox" role="search">
+        <form id="rtd-search-form" class="wy-form search-form" action="../../search.html" method="get">
+          <div class="search-field">
+            <input type="search" name="q" placeholder="Search docs..." aria-label="Search docs" autocomplete="off" />
+            <button type="submit" class="search-submit" aria-label="Search" title="Search">
+              <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+            </button>
+          </div>
+          <input type="hidden" name="check_keywords" value="yes" />
+          <input type="hidden" name="area" value="default" />
+        </form>
+      </div>
+    </aside>
+    <aside class="aside-recent-logs">
+      <h3>Recent Logs</h3>
+      <ul>
+        <li><a href="../../log/26.341-000000/index.html">Launch turing Mathematical Catalog (Morphogenesis, 0.1.0)</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-tags">
+      <h3>Tags</h3>
+      <ul>
+        <li><a href="../../tags/catalog.html">catalog</a></li>
+        <li><a href="../../tags/init.html">init</a></li>
+        <li><a href="../../tags/morphogenesis.html">morphogenesis</a></li>
+        <li><a href="../../tags/phyllotaxis.html">phyllotaxis</a></li>
+        <li><a href="../../tags/spherical-harmonics.html">spherical-harmonics</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-categories">
+      <h3>Categories</h3>
+      <ul>
+        <li><a href="../../categories/release.html">release</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-types">
+      <h3>Types</h3>
+      <ul>
+        <li><a href="../../types/book.html">book</a></li>
+        <li><a href="../../types/catalog_entry.html">catalog_entry</a></li>
+        <li><a href="../../types/log.html">log</a></li>
+        <li><a href="../../types/source_record.html">source_record</a></li>
+      </ul>
+    </aside>
+  </div>
+  <footer>
+    <div class="footer-nav">
+      <ul>
+        <li><a href="../../glossary.html"  >Glossary</a></li>
+        <li><a href="../../connect.html"  >Connect</a></li>
+        <li><a href="../../todos/index.html"  >Todos</a></li>
+        <li><a href="../../changelog.html"  >changelog</a></li>
+        <li><a href="https://github.com/geometor/turing" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://github.com/geometor/turing/issues" target="_blank" rel="noopener">Support</a></li>
+      </ul>
+    </div>
+    <hr />
+    <div role="contentinfo">
+      <p>
+        &copy; Copyright 2026, GEOMETOR.
+      </p>
+    </div>
+  </footer>
+
+  <script src="../../_static/jquery.js?v=5d32c60e"></script>
+  <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+  <script src="../../_static/documentation_options.js?v=01f34227"></script>
+  <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+  <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+  <script src="../../_static/js/collection_controls.js?v=aec22690"></script>
+  <script src="../../_static/js/collection_directory.js?v=7a037c0e"></script>
+  <script src="../../_static/js/geometor-stage.js?v=7baf8423"></script>
+  <script src="../../_static/js/geometor_interactive.js?v=171809dd"></script>
+  <script src="../../_static/js/margin_notes.js?v=b3cd3304"></script>
+  <script src="../../_static/js/book_outline.js?v=aca1ae7c"></script>
+  <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
+  <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+  <script src="../../_static/js/search_highlight.js"></script>
+
+</body>
+</html>

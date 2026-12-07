@@ -1,0 +1,576 @@
+{
+  "schema": "photon.card.v1",
+  "site": {
+    "org": "geometor",
+    "org_name": "GEOMETOR",
+    "repo": "turing",
+    "repo_name": "turing",
+    "title": "Morphogenesis and Phyllotaxis",
+    "base_url": "https://geometor.github.io/turing",
+    "github_url": "https://github.com/geometor/turing",
+    "emblem": "https://geometor.github.io/turing/_static/medallion.svg"
+  },
+  "cards": {
+    "about/index": {
+      "id": "about/index",
+      "docname": "about/index",
+      "type": "article",
+      "title": "About",
+      "url": "https://geometor.github.io/turing/about/",
+      "kicker": "GEOMETOR • turing",
+      "description": "geometor/turing is an eight-entry mathematical catalog and symbolic verification suite honoring Alan Mathison Turing’s late theoretical biology work at the University of Manchester (1950–1954). It unifies three mathematical pillars:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/turing/_static/medallion.svg",
+      "image_alt": "About"
+    },
+    "bibliography": {
+      "id": "bibliography",
+      "docname": "bibliography",
+      "type": "article",
+      "title": "Bibliography",
+      "url": "https://geometor.github.io/turing/bibliography.html",
+      "kicker": "GEOMETOR • turing",
+      "description": "Author: person-turing (1952) · Venue: Philosophical Transactions of the Royal Society of London, Series B, Biological Sciences, Vol. 237, No. 641, pp. 37–72 (14 August 1952)",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/turing/_static/medallion.svg",
+      "image_alt": "Bibliography",
+      "labels": [
+        "bibliography",
+        "cite-turing-1952",
+        "cite-turing-archive-kings",
+        "cite-richards-1954",
+        "cite-saunders-1992",
+        "cite-thompson-1917",
+        "cite-haeckel-1887",
+        "cite-haeckel-1899",
+        "cite-swinton-ochu-2016"
+      ]
+    },
+    "catalog/01_two_cell_instability/index": {
+      "id": "catalog/01_two_cell_instability/index",
+      "docname": "catalog/01_two_cell_instability/index",
+      "type": "catalog_entry",
+      "title": "Two-Cell Diffusion-Driven Instability",
+      "url": "https://geometor.github.io/turing/catalog/01_two_cell_instability/",
+      "kicker": "GEOMETOR • turing",
+      "description": "Two identical cells coupled by linear diffusion of a slow activator X and a fast inhibitor Y can depart spontaneously from a homogeneously stable equilibrium (tr J₀ < 0, det J₀ > 0) whenever the diffusion ratio ν / μ exceeds the critical…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/turing/_static/medallion.svg",
+      "image": "https://geometor.github.io/turing/catalog/01_two_cell_instability/turing_two_cell_eigenmodes.svg",
+      "image_alt": "Two-Cell Diffusion-Driven Instability",
+      "labels": [
+        "turing-01"
+      ]
+    },
+    "catalog/02_ring_spread_spectrum/index": {
+      "id": "catalog/02_ring_spread_spectrum/index",
+      "docname": "catalog/02_ring_spread_spectrum/index",
+      "type": "catalog_entry",
+      "title": "Discrete Ring Spectrum and Golden Spreads",
+      "url": "https://geometor.github.io/turing/catalog/02_ring_spread_spectrum/",
+      "kicker": "GEOMETOR • turing",
+      "description": "On a closed ring of N cells coupled by nearest-neighbor diffusion, the discrete Laplacian eigenvalue of Fourier mode s equals -U_s = -4 sin²(πs/N) = -4 spread(πs/N). For Turing’s Section 10 ring of N = 20 cells, every even mode plus s = 5…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/turing/_static/medallion.svg",
+      "image": "https://geometor.github.io/turing/catalog/02_ring_spread_spectrum/turing_ring_20_spectrum.svg",
+      "image_alt": "Discrete Ring Spectrum and Golden Spreads",
+      "labels": [
+        "turing-02"
+      ]
+    },
+    "catalog/03_six_dynamical_regimes/index": {
+      "id": "catalog/03_six_dynamical_regimes/index",
+      "docname": "catalog/03_six_dynamical_regimes/index",
+      "type": "catalog_entry",
+      "title": "Six Asymptotic Dynamical Regimes",
+      "url": "https://geometor.github.io/turing/catalog/03_six_dynamical_regimes/",
+      "kicker": "GEOMETOR • turing",
+      "description": "Varying the chemical reaction Jacobian and diffusion tensor of a ring of cells yields exactly six qualitative onset classes (a)–(f), partitioned by two independent algebraic invariants: whether the dominant eigenvalue crosses the…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/turing/_static/medallion.svg",
+      "image_alt": "Six Asymptotic Dynamical Regimes",
+      "labels": [
+        "turing-03"
+      ]
+    },
+    "catalog/04_parastichy_matrices/index": {
+      "id": "catalog/04_parastichy_matrices/index",
+      "docname": "catalog/04_parastichy_matrices/index",
+      "type": "catalog_entry",
+      "title": "Unimodular Parastichy Matrices and Stern-Brocot Equivalence",
+      "url": "https://geometor.github.io/turing/catalog/04_parastichy_matrices/",
+      "kicker": "GEOMETOR • turing",
+      "description": "Every orientation-preserving change of conspicuous parastichy basis on a cylindrical botanical Bravais lattice acts by a unimodular matrix in SL(2, Z) generated by the Stern–Brocot shear matrices L and R; alternating RL words match even…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/turing/_static/medallion.svg",
+      "image": "https://geometor.github.io/turing/catalog/04_parastichy_matrices/turing_parastichy_lattice.svg",
+      "image_alt": "Unimodular Parastichy Matrices and Stern-Brocot Equivalence",
+      "labels": [
+        "turing-04"
+      ]
+    },
+    "catalog/05_triple_wave_resonance/index": {
+      "id": "catalog/05_triple_wave_resonance/index",
+      "docname": "catalog/05_triple_wave_resonance/index",
+      "type": "catalog_entry",
+      "title": "Critical-Circle Triple-Wave Resonance",
+      "url": "https://geometor.github.io/turing/catalog/05_triple_wave_resonance/",
+      "kicker": "GEOMETOR • turing",
+      "description": "On a cylindrical shoot apex, three morphogen plane waves with wavevectors k₁, k₂, k₃ lying on the Turing critical instability circle ‖k_j‖² = k_c² satisfy quadratic nonlinear resonance k₁ + k₂ + k₃ = 0 if and only if they form an…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/turing/_static/medallion.svg",
+      "image": "https://geometor.github.io/turing/catalog/05_triple_wave_resonance/turing_parastichy_lattice.svg",
+      "image_alt": "Critical-Circle Triple-Wave Resonance",
+      "labels": [
+        "turing-05"
+      ]
+    },
+    "catalog/06_spherical_gastrulation/index": {
+      "id": "catalog/06_spherical_gastrulation/index",
+      "docname": "catalog/06_spherical_gastrulation/index",
+      "type": "catalog_entry",
+      "title": "Spherical Gastrulation and Lower Platonic Harmonics",
+      "url": "https://geometor.github.io/turing/catalog/06_spherical_gastrulation/",
+      "kicker": "GEOMETOR • turing",
+      "description": "On a spherical shell of radius R, the Laplace–Beltrami operator diagonalizes in exact homogeneous harmonic polynomials H_ℓ(x, y, z) with eigenvalue -ℓ(ℓ + 1)/R² and multiplicity 2ℓ + 1. Degree ℓ = 1 breaks spherical symmetry along a…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/turing/_static/medallion.svg",
+      "image": "https://geometor.github.io/turing/catalog/06_spherical_gastrulation/turing_octahedral_mode.svg",
+      "image_alt": "Spherical Gastrulation and Lower Platonic Harmonics",
+      "labels": [
+        "turing-06"
+      ]
+    },
+    "catalog/07_icosahedral_radiolaria/index": {
+      "id": "catalog/07_icosahedral_radiolaria/index",
+      "docname": "catalog/07_icosahedral_radiolaria/index",
+      "type": "catalog_entry",
+      "title": "Icosahedral Spherical Harmonic and Radiolarian Morphogenesis",
+      "url": "https://geometor.github.io/turing/catalog/07_icosahedral_radiolaria/",
+      "kicker": "GEOMETOR • turing",
+      "description": "Because the icosahedral point group I_h admits no nontrivial invariant spherical harmonic of degrees 1 through 5, degree ℓ = 6 hosts the unique lowest-order icosahedral harmonic H_6(x, y, z) over Z[φ] (dim H_6^{I_h} = 1). Summing…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/turing/_static/medallion.svg",
+      "image": "https://geometor.github.io/turing/catalog/07_icosahedral_radiolaria/turing_spherical_harmonics.svg",
+      "image_alt": "Icosahedral Spherical Harmonic and Radiolarian Morphogenesis",
+      "labels": [
+        "turing-07"
+      ]
+    },
+    "catalog/08_ferranti_computation/index": {
+      "id": "catalog/08_ferranti_computation/index",
+      "docname": "catalog/08_ferranti_computation/index",
+      "type": "catalog_entry",
+      "title": "Ferranti Mark I Nonlinear Computation and Modern Verification",
+      "url": "https://geometor.github.io/turing/catalog/08_ferranti_computation/",
+      "kicker": "GEOMETOR • turing",
+      "description": "While linear dispersion theory predicts onset wavelength and symmetry class, final biological pattern selection—amplitude saturation, phase locking, and defect annealing— requires nonlinear integration. Between 1951 and 1954, Alan Turing…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/turing/_static/medallion.svg",
+      "image_alt": "Ferranti Mark I Nonlinear Computation and Modern Verification",
+      "labels": [
+        "turing-08"
+      ]
+    },
+    "catalog/index": {
+      "id": "catalog/index",
+      "docname": "catalog/index",
+      "type": "book",
+      "title": "Morphogenesis and Phyllotaxis",
+      "url": "https://geometor.github.io/turing/catalog/",
+      "subtitle": "Alan Mathison Turing’s Late Work (1950–1954) — Exact Symbolic Catalog",
+      "kicker": "GEOMETOR • turing",
+      "hero_kicker": "Manchester · 1950–1954 · 8 Entries · Exact SymPy Morphogenesis & Phyllotaxis",
+      "description": "A copyright-clean eight-entry mathematical catalog formalizing Alan Turing’s 1952 reaction-diffusion instability, 20-cell ring spectrum over Q(phi), six dynamical regimes, unimodular parastichy matrices, critical-circle triple-wave…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/turing/_static/medallion.svg",
+      "image": "https://geometor.github.io/turing/catalog/02_ring_spread_spectrum/turing_ring_20_spectrum.svg",
+      "image_alt": "Morphogenesis and Phyllotaxis",
+      "media_style": "vector",
+      "featured": 1,
+      "facets": {
+        "author": "Alan Mathison Turing",
+        "year": "1952",
+        "year_sort": 1952,
+        "year_label": "1950–1954",
+        "year_display": "1950–1954"
+      },
+      "labels": [
+        "turing-catalog"
+      ]
+    },
+    "changelog": {
+      "id": "changelog",
+      "docname": "changelog",
+      "type": "article",
+      "title": "changelog",
+      "url": "https://geometor.github.io/turing/changelog.html",
+      "kicker": "GEOMETOR • turing",
+      "description": "Complete the copyright-clean eight-entry mathematical catalog geometor.turing honoring Alan Mathison Turing’s late morphogenesis and phyllotaxis work (1950–1954).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/turing/_static/medallion.svg",
+      "image_alt": "changelog"
+    },
+    "connect": {
+      "id": "connect",
+      "docname": "connect",
+      "type": "article",
+      "title": "Connect",
+      "url": "https://geometor.github.io/turing/connect.html",
+      "kicker": "GEOMETOR • turing",
+      "description": "Join the discussion, report issues, or contribute via GitHub:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/turing/_static/medallion.svg",
+      "image_alt": "Connect"
+    },
+    "demos/demo": {
+      "id": "demos/demo",
+      "docname": "demos/demo",
+      "type": "article",
+      "title": "Demo",
+      "url": "https://geometor.github.io/turing/demos/demo.html",
+      "kicker": "GEOMETOR • turing",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/turing/_static/medallion.svg",
+      "image_alt": "Demo"
+    },
+    "demos/index": {
+      "id": "demos/index",
+      "docname": "demos/index",
+      "type": "article",
+      "title": "Demos",
+      "url": "https://geometor.github.io/turing/demos/",
+      "kicker": "GEOMETOR • turing",
+      "description": "Executable demonstration scripts in demos/:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/turing/_static/medallion.svg",
+      "image_alt": "Demos"
+    },
+    "glossary": {
+      "id": "glossary",
+      "docname": "glossary",
+      "type": "article",
+      "title": "Glossary",
+      "url": "https://geometor.github.io/turing/glossary.html",
+      "kicker": "GEOMETOR • turing",
+      "description": "The exact threshold ratio r_c = (\\nu / \\mu)_c of inhibitor-to-activator diffusion rates above which a homogeneously stable two-morphogen reaction system becomes linearly unstable to spatial perturbations. For Turing’s § 4 Jacobian, r_c =…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/turing/_static/medallion.svg",
+      "image_alt": "Glossary"
+    },
+    "index": {
+      "id": "index",
+      "docname": "index",
+      "type": "project",
+      "title": "Alan Mathison Turing",
+      "url": "https://geometor.github.io/turing/",
+      "kicker": "GEOMETOR • turing",
+      "description": "Alan Mathison Turing (1912–1954) devoted his final Manchester years (1950–1954) to a bold mathematical question: how can an initially uniform living embryo break symmetry into stripes, spirals, whorls, and polyhedral skeletons? Bridging…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/turing/_static/medallion.svg",
+      "image": "https://geometor.github.io/turing/_static/medallion.svg",
+      "image_alt": "Alan Mathison Turing Morphogenesis Medallion"
+    },
+    "log/26.341-000000/index": {
+      "id": "log/26.341-000000/index",
+      "docname": "log/26.341-000000/index",
+      "type": "log",
+      "title": "Launch turing Mathematical Catalog (Morphogenesis, 0.1.0)",
+      "url": "https://geometor.github.io/turing/log/26.341-000000/",
+      "kicker": "GEOMETOR • turing",
+      "description": "Completed the initial copyright-clean release of geometor.turing (Morphogenesis and Phyllotaxis — Alan Mathison Turing’s Late Work, 1950–1954) with:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/turing/_static/medallion.svg",
+      "image_alt": "Launch turing Mathematical Catalog (Morphogenesis, 0.1.0)",
+      "facets": {
+        "author": "phiarchitect",
+        "date": "26.341-000000",
+        "tags": [
+          "init",
+          "catalog",
+          "morphogenesis",
+          "phyllotaxis",
+          "spherical-harmonics"
+        ],
+        "categories": [
+          "release"
+        ]
+      }
+    },
+    "log/index": {
+      "id": "log/index",
+      "docname": "log/index",
+      "type": "article",
+      "title": "Log",
+      "url": "https://geometor.github.io/turing/log/",
+      "kicker": "GEOMETOR • turing",
+      "description": "Chronological development and research log for geometor.turing.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/turing/_static/medallion.svg",
+      "image_alt": "Log"
+    },
+    "modules/api/src/geometor/turing/__main__/index": {
+      "id": "modules/api/src/geometor/turing/__main__/index",
+      "docname": "modules/api/src/geometor/turing/__main__/index",
+      "type": "article",
+      "title": "src.geometor.turing.__main__",
+      "url": "https://geometor.github.io/turing/modules/api/src/geometor/turing/__main__/",
+      "kicker": "GEOMETOR • turing",
+      "description": "Package entry point for python -m geometor.turing.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/turing/_static/medallion.svg",
+      "image_alt": "src.geometor.turing.__main__"
+    },
+    "modules/api/src/geometor/turing/app/index": {
+      "id": "modules/api/src/geometor/turing/app/index",
+      "docname": "modules/api/src/geometor/turing/app/index",
+      "type": "article",
+      "title": "src.geometor.turing.app",
+      "url": "https://geometor.github.io/turing/modules/api/src/geometor/turing/app/",
+      "kicker": "GEOMETOR • turing",
+      "description": "Command-line interface for geometor.turing.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/turing/_static/medallion.svg",
+      "image_alt": "src.geometor.turing.app"
+    },
+    "modules/api/src/geometor/turing/catalog/index": {
+      "id": "modules/api/src/geometor/turing/catalog/index",
+      "docname": "modules/api/src/geometor/turing/catalog/index",
+      "type": "article",
+      "title": "src.geometor.turing.catalog",
+      "url": "https://geometor.github.io/turing/modules/api/src/geometor/turing/catalog/",
+      "kicker": "GEOMETOR • turing",
+      "description": "Catalog manifest loader and exact-symbolic validation helpers.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/turing/_static/medallion.svg",
+      "image_alt": "src.geometor.turing.catalog"
+    },
+    "modules/api/src/geometor/turing/figures/index": {
+      "id": "modules/api/src/geometor/turing/figures/index",
+      "docname": "modules/api/src/geometor/turing/figures/index",
+      "type": "article",
+      "title": "src.geometor.turing.figures",
+      "url": "https://geometor.github.io/turing/modules/api/src/geometor/turing/figures/",
+      "kicker": "GEOMETOR • turing",
+      "description": "Theme-adaptive .euclid-graphic SVG figure generators for geometor.turing.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/turing/_static/medallion.svg",
+      "image_alt": "src.geometor.turing.figures"
+    },
+    "modules/api/src/geometor/turing/index": {
+      "id": "modules/api/src/geometor/turing/index",
+      "docname": "modules/api/src/geometor/turing/index",
+      "type": "article",
+      "title": "src.geometor.turing",
+      "url": "https://geometor.github.io/turing/modules/api/src/geometor/turing/",
+      "kicker": "GEOMETOR • turing",
+      "description": "Public package interface for geometor.turing.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/turing/_static/medallion.svg",
+      "image_alt": "src.geometor.turing"
+    },
+    "modules/api/src/geometor/turing/morphogenesis/index": {
+      "id": "modules/api/src/geometor/turing/morphogenesis/index",
+      "docname": "modules/api/src/geometor/turing/morphogenesis/index",
+      "type": "article",
+      "title": "src.geometor.turing.morphogenesis",
+      "url": "https://geometor.github.io/turing/modules/api/src/geometor/turing/morphogenesis/",
+      "kicker": "GEOMETOR • turing",
+      "description": "Exact symbolic reaction-diffusion morphogenesis engine for Alan Turing (1952).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/turing/_static/medallion.svg",
+      "image_alt": "src.geometor.turing.morphogenesis"
+    },
+    "modules/api/src/geometor/turing/phyllotaxis_lattice/index": {
+      "id": "modules/api/src/geometor/turing/phyllotaxis_lattice/index",
+      "docname": "modules/api/src/geometor/turing/phyllotaxis_lattice/index",
+      "type": "article",
+      "title": "src.geometor.turing.phyllotaxis_lattice",
+      "url": "https://geometor.github.io/turing/modules/api/src/geometor/turing/phyllotaxis_lattice/",
+      "kicker": "GEOMETOR • turing",
+      "description": "Exact symbolic SL(2, \\mathbb{Z}) cylindrical phyllotaxis lattice engine.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/turing/_static/medallion.svg",
+      "image_alt": "src.geometor.turing.phyllotaxis_lattice"
+    },
+    "modules/api/src/geometor/turing/spherical_modes/index": {
+      "id": "modules/api/src/geometor/turing/spherical_modes/index",
+      "docname": "modules/api/src/geometor/turing/spherical_modes/index",
+      "type": "article",
+      "title": "src.geometor.turing.spherical_modes",
+      "url": "https://geometor.github.io/turing/modules/api/src/geometor/turing/spherical_modes/",
+      "kicker": "GEOMETOR • turing",
+      "description": "Exact symbolic Platonic spherical harmonics on S^2 (Turing 1952 § 12 & Richards 1954).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/turing/_static/medallion.svg",
+      "image_alt": "src.geometor.turing.spherical_modes"
+    },
+    "modules/index": {
+      "id": "modules/index",
+      "docname": "modules/index",
+      "type": "article",
+      "title": "Modules",
+      "url": "https://geometor.github.io/turing/modules/",
+      "kicker": "GEOMETOR • turing",
+      "description": "Exact symbolic Python API for geometor.turing (Python 3.13, zero floating-point approximations in all mathematical invariants):",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/turing/_static/medallion.svg",
+      "image_alt": "Modules"
+    },
+    "persons": {
+      "id": "persons",
+      "docname": "persons",
+      "type": "article",
+      "title": "People",
+      "url": "https://geometor.github.io/turing/persons.html",
+      "kicker": "GEOMETOR • turing",
+      "description": "Dates: 1912–1954 · Role: British Mathematician, Logician & Theoretical Morphologist (King’s College, Cambridge; University of Manchester)",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/turing/_static/medallion.svg",
+      "image_alt": "People",
+      "labels": [
+        "persons",
+        "person-turing",
+        "person-richards",
+        "person-wardlaw",
+        "person-thompson",
+        "person-haeckel",
+        "person-church",
+        "person-bravais",
+        "person-tait",
+        "person-gandy",
+        "person-saunders"
+      ]
+    },
+    "sources/index": {
+      "id": "sources/index",
+      "docname": "sources/index",
+      "type": "article",
+      "title": "Sources",
+      "url": "https://geometor.github.io/turing/sources/",
+      "kicker": "GEOMETOR • turing",
+      "description": "All primary sources referenced in this mathematical catalog remain under copyright and are linked strictly via official external persistent identifiers (Royal Society DOI and the King’s College Turing Digital Archive). Zero scanned pages…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/turing/_static/medallion.svg",
+      "image_alt": "Sources",
+      "labels": [
+        "sources"
+      ]
+    },
+    "sources/kings-college-turing-archive": {
+      "id": "sources/kings-college-turing-archive",
+      "docname": "sources/kings-college-turing-archive",
+      "type": "source_record",
+      "title": "King’s College Turing Digital Archive (1951–1954)",
+      "url": "https://geometor.github.io/turing/sources/kings-college-turing-archive.html",
+      "kicker": "GEOMETOR • turing",
+      "description": "External archival pointer to the Turing Digital Archive morphogenesis, phyllotaxis, and Ferranti Mark I manuscripts (AMT/B/22, AMT/C/24–28, AMT/K/3).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/turing/_static/medallion.svg",
+      "image_alt": "King’s College Turing Digital Archive (1951–1954)",
+      "facets": {
+        "author": "Alan Mathison Turing",
+        "year": "1954",
+        "year_sort": 1954,
+        "year_display": "1954",
+        "era": "King’s College, Cambridge",
+        "site_url": "https://turingarchive.kings.cam.ac.uk/",
+        "languages": [
+          "English"
+        ]
+      },
+      "bib": {
+        "citation_key": "turing_archive_kings"
+      },
+      "labels": [
+        "source-kings-college-turing-archive"
+      ]
+    },
+    "sources/royal-society-1952": {
+      "id": "sources/royal-society-1952",
+      "docname": "sources/royal-society-1952",
+      "type": "source_record",
+      "title": "The Chemical Basis of Morphogenesis (Royal Society, 1952)",
+      "url": "https://geometor.github.io/turing/sources/royal-society-1952.html",
+      "kicker": "GEOMETOR • turing",
+      "description": "External DOI provenance record for Alan Turing’s 1952 Royal Society morphogenesis memoir (Phil. Trans. R. Soc. Lond. B 237, pp. 37–72).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/turing/_static/medallion.svg",
+      "image_alt": "The Chemical Basis of Morphogenesis (Royal Society, 1952)",
+      "facets": {
+        "author": "Alan Mathison Turing",
+        "year": "1952",
+        "year_sort": 1952,
+        "year_display": "1952",
+        "era": "Royal Society of London",
+        "site_url": "https://doi.org/10.1098/rstb.1952.0012",
+        "languages": [
+          "English"
+        ]
+      },
+      "bib": {
+        "citation_key": "turing_1952"
+      },
+      "labels": [
+        "source-royal-society-1952"
+      ]
+    },
+    "todos/index": {
+      "id": "todos/index",
+      "docname": "todos/index",
+      "type": "article",
+      "title": "Todos",
+      "url": "https://geometor.github.io/turing/todos/",
+      "kicker": "GEOMETOR • turing",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/turing/_static/medallion.svg",
+      "image_alt": "Todos"
+    },
+    "usage/index": {
+      "id": "usage/index",
+      "docname": "usage/index",
+      "type": "article",
+      "title": "Usage",
+      "url": "https://geometor.github.io/turing/usage/",
+      "kicker": "GEOMETOR • turing",
+      "description": "Run the symbolic verification suite, regenerate the calibrated .euclid-graphic SVG figures, and build the Sphinx codex locally on Python 3.13:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/turing/_static/medallion.svg",
+      "image_alt": "Usage"
+    }
+  },
+  "labels": {
+    "bibliography": "bibliography",
+    "cite-turing-1952": "bibliography",
+    "cite-turing-archive-kings": "bibliography",
+    "cite-richards-1954": "bibliography",
+    "cite-saunders-1992": "bibliography",
+    "cite-thompson-1917": "bibliography",
+    "cite-haeckel-1887": "bibliography",
+    "cite-haeckel-1899": "bibliography",
+    "cite-swinton-ochu-2016": "bibliography",
+    "turing-01": "catalog/01_two_cell_instability/index",
+    "turing-02": "catalog/02_ring_spread_spectrum/index",
+    "turing-03": "catalog/03_six_dynamical_regimes/index",
+    "turing-04": "catalog/04_parastichy_matrices/index",
+    "turing-05": "catalog/05_triple_wave_resonance/index",
+    "turing-06": "catalog/06_spherical_gastrulation/index",
+    "turing-07": "catalog/07_icosahedral_radiolaria/index",
+    "turing-08": "catalog/08_ferranti_computation/index",
+    "turing-catalog": "catalog/index",
+    "persons": "persons",
+    "person-turing": "persons",
+    "person-richards": "persons",
+    "person-wardlaw": "persons",
+    "person-thompson": "persons",
+    "person-haeckel": "persons",
+    "person-church": "persons",
+    "person-bravais": "persons",
+    "person-tait": "persons",
+    "person-gandy": "persons",
+    "person-saunders": "persons",
+    "sources": "sources/index",
+    "source-kings-college-turing-archive": "sources/kings-college-turing-archive",
+    "source-royal-society-1952": "sources/royal-society-1952"
+  }
+}

@@ -1,0 +1,139 @@
+src.geometor.turing.figures
+===========================
+
+.. py:module:: src.geometor.turing.figures
+
+.. autoapi-nested-parse::
+
+   Theme-adaptive ``.euclid-graphic`` SVG figure generators for ``geometor.turing``.
+
+   Produces calibrated, zero-JavaScript vector figures built strictly from exact
+   symbolic coordinates in :mod:`geometor.turing.morphogenesis`,
+   :mod:`geometor.turing.phyllotaxis_lattice`, :mod:`geometor.turing.spherical_modes`,
+   and :mod:`geometor.polyhedra`:
+
+   1. ``turing_two_cell_eigenmodes.svg`` — § 4 dispersion curve :math:`\lambda_+(U)`
+      with exact maximum at :math:`(U^*, \lambda_+^*) = (2, +2)` and saddle phase
+      portrait displaying eigenvectors :math:`\mathbf{v}_+ = (3, 1)^T` and
+      :math:`\mathbf{v}_- = (1, 3)^T`.
+   2. ``turing_ring_20_spectrum.svg`` — § 10 :math:`N = 20` discrete ring with
+      mode :math:`s = 4` standing wave and exact spread spectrum
+      :math:`U_s = 4\operatorname{spread}(\pi s / 20)`.
+   3. ``turing_parastichy_lattice.svg`` — :math:`SL(2, \mathbb{Z})` cylindrical
+      Bravais lattice with unimodular :math:`(3, 5)` parastichies paired with the
+      critical-circle equilateral triple-wave resonance triangle
+      :math:`\mathbf{k}_1 + \mathbf{k}_2 + \mathbf{k}_3 = \mathbf{0}`.
+   4. ``turing_spherical_harmonics.svg`` — Vacuated icosahedral :math:`I_h`
+      :math:`\ell = 6` radiolarian cage rendered via
+      :func:`geometor.polyhedra.render_solid_svg`, alongside helpers for the
+      tetrahedral (:math:`T_d`, :math:`\ell = 3`) and octahedral (:math:`O_h`,
+      :math:`\ell = 4`) Platonic modes.
+   5. ``docsrc/_static/medallion.svg`` — Clean ``emblem_only`` Pantheon medallion
+      depicting a 20-cell reaction-diffusion ring, standing wave, and central
+      icosahedral radiolarian core.
+
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.geometor.turing.figures.render_two_cell_eigenmodes_svg
+   src.geometor.turing.figures.render_ring_20_spectrum_svg
+   src.geometor.turing.figures.render_parastichy_lattice_svg
+   src.geometor.turing.figures.render_platonic_harmonic_solid_svg
+   src.geometor.turing.figures.render_spherical_harmonics_svg
+   src.geometor.turing.figures.render_medallion_svg
+   src.geometor.turing.figures.generate_all_figures
+
+
+Module Contents
+---------------
+
+.. py:function:: render_two_cell_eigenmodes_svg() -> str
+
+   Render Turing's § 4 two-cell dispersion curve and eigenvector portrait.
+
+   Computes the exact symbolic dispersion curve :math:`\lambda_+(U)` for
+   :math:`a = 5, b = -6, c = 6, d = -7, \mu = 1/2, \nu = 9/2` directly via
+   :func:`~geometor.turing.morphogenesis.ring_dispersion_eigenvalues`, highlighting
+   the homogeneous root :math:`(0, -1)`, the unstable band :math:`\lambda_+(U) > 0`,
+   the exact global maximum :math:`(2, +2)`, and the coupled saddle eigenvectors
+   :math:`\mathbf{v}_+ = (3, 1)^T` and :math:`\mathbf{v}_- = (1, 3)^T`.
+
+   :returns: Valid XML SVG string with 5-layer ``.euclid-graphic`` structure.
+
+
+.. py:function:: render_ring_20_spectrum_svg() -> str
+
+   Render Turing's § 10 ``N = 20`` ring mode ``s = 4`` and exact spread spectrum.
+
+   Uses :func:`~geometor.turing.morphogenesis.twenty_cell_ring_spectrum` to plot
+   both the 20-cell ring deformed by the :math:`s = 4` standing wave
+   (:math:`U_4 = 3 - \phi \in \mathbb{Q}(\phi)`) and the complete exact spectrum
+   :math:`U_s = 4\operatorname{spread}(\pi s / 20)` for :math:`s = 0, \dots, 10`.
+
+   :returns: Valid XML SVG string with 5-layer ``.euclid-graphic`` structure.
+
+
+.. py:function:: render_parastichy_lattice_svg() -> str
+
+   Render the ``SL(2, Z)`` cylindrical lattice and triple-wave resonance circle.
+
+   Left panel displays the unrolled cylindrical Bravais lattice of golden-angle
+   primordia (:math:`\alpha = \phi^{-2}`) with opposing ``(3, 5)`` parastichies
+   and the unimodular fundamental parallelogram (:math:`\det = \pm 1`).
+   Right panel displays Turing's reciprocal flow-vector critical circle
+   :math:`|\mathbf{k}|^2 = k_c^2` inscribed with the exact equilateral resonance
+   triangle :math:`\mathbf{k}_1 + \mathbf{k}_2 + \mathbf{k}_3 = \mathbf{0}`
+   (spread :math:`3/4`), enforcing :math:`m + n = p`.
+
+   :returns: Valid XML SVG string with 5-layer ``.euclid-graphic`` structure.
+
+
+.. py:function:: render_platonic_harmonic_solid_svg(solid_name: str, *, yaw_deg: float = 28.0, pitch_deg: float = 19.0, style: str = 'woodcut_vacuum', width: int = 540, height: int = 480, graphic_id: str | None = None) -> str
+
+   Render a vacuated Platonic spherical-harmonic cage via ``geometor.polyhedra``.
+
+   :param solid_name: Canonical Platonic name (``"tetrahedron"``, ``"octahedron"``,
+                      or ``"icosahedron"``).
+   :param yaw_deg: Orbit camera yaw angle in degrees.
+   :param pitch_deg: Orbit camera pitch angle in degrees.
+   :param style: ``geometor.polyhedra`` SVG style (defaults to ``"woodcut_vacuum"``).
+   :param width: Viewport width in pixels.
+   :param height: Viewport height in pixels.
+   :param graphic_id: Optional ``data-graphic-id`` attribute.
+
+   :returns: Valid XML ``.euclid-graphic`` SVG string with zero ``<script>`` elements.
+
+
+.. py:function:: render_spherical_harmonics_svg() -> str
+
+   Render the vacuated icosahedral :math:`I_h` :math:`\ell = 6` radiolarian cage.
+
+   Produces the canonical ``turing_spherical_harmonics.svg`` honoring Alan Turing
+   and Bernard Richards (1954) alongside Ernst Haeckel's *Circogonia icosahedra*.
+
+
+.. py:function:: render_medallion_svg() -> str
+
+   Render the clean ``emblem_only`` Pantheon medallion for ``geometor/turing``.
+
+   Dimensions ``viewBox="0 0 200 200"``, dark circular badge ``#0e1410`` with
+   emerald ``#2e6f40`` and gold ``#d4af37`` accents depicting:
+
+   - A 20-cell reaction-diffusion ring (:math:`N = 20`, Turing § 10),
+   - A continuous sinusoidal standing wave (:math:`s = 4`, :math:`U_4 = 3 - \phi`),
+   - A central projected icosahedral radiolarian core (:math:`I_h`, :math:`\ell = 6`).
+
+
+.. py:function:: generate_all_figures(docsrc_dir: pathlib.Path) -> dict[str, pathlib.Path]
+
+   Generate and write all calibrated SVGs and the Pantheon medallion into ``docsrc/``.
+
+   :param docsrc_dir: Path to the repository's ``docsrc/`` directory.
+
+   :returns: Mapping of logical figure keys to written output :class:`~pathlib.Path` objects.
+
+
