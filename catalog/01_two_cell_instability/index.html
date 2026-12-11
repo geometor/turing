@@ -31,9 +31,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../../_static/css/styles.css?v=7a4e6df1" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/styles.css?v=89b465f5" />
   <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css?v=4ae1632d" />
-  <link rel="stylesheet" type="text/css" href="../../_static/css/geometor-svg.css?v=3b7c6bb1" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/geometor-svg.css?v=59938cd4" />
   <link rel="stylesheet" href="../../_static/css/print.css" type="text/css" media="print" />
   <link rel="icon" href="../../_static/favicon.ico" />
 </head>
@@ -114,8 +114,8 @@
         <figure class="photon-picture photon-svg">
             <svg class="euclid-graphic geometor-svg turing-diagram" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" width="880" height="420" data-graphic-id="turing-two-cell-eigenmodes" data-svg-scope="s-2277d405">
           <style>
-            svg[data-svg-scope="s-2277d405"] { --geom-canvas-bg: transparent; --geom-muted: #94a3b8; --geom-grid: rgba(148, 163, 184, 0.20); --geom-axis: #94a3b8; --geom-rose: #fb7185; --geom-panel-stroke: rgba(148, 163, 184, 0.28); --geom-font-mono: ui-monospace, SFMono-Regular, Menlo, monospace; font-family: var(--geom-font-sans) }
-            body.light-mode svg[data-svg-scope="s-2277d405"], [data-theme="light"] svg[data-svg-scope="s-2277d405"] { --geom-muted: #52525b; --geom-grid: rgba(82, 82, 91, 0.16); --geom-axis: #52525b; --geom-rose: #be123c; --geom-panel-stroke: rgba(82, 82, 91, 0.24) }
+            svg[data-svg-scope="s-2277d405"] { --geom-grid: rgba(148, 163, 184, 0.20); --geom-axis: #94a3b8; --geom-rose: #fb7185; --geom-panel-stroke: rgba(148, 163, 184, 0.28); --geom-font-mono: ui-monospace, SFMono-Regular, Menlo, monospace; font-family: var(--geom-font-sans) }
+            body.light-mode svg[data-svg-scope="s-2277d405"], [data-theme="light"] svg[data-svg-scope="s-2277d405"] { --geom-grid: rgba(82, 82, 91, 0.16); --geom-axis: #52525b; --geom-rose: #be123c; --geom-panel-stroke: rgba(82, 82, 91, 0.24) }
             svg[data-svg-scope="s-2277d405"] body.light-mode .turing-diagram, svg[data-svg-scope="s-2277d405"] [data-theme="light"] .turing-diagram, svg[data-svg-scope="s-2277d405"] [data-geom-theme="light"] .turing-diagram { --geom-fg: #18181b; --geom-muted: #52525b; --geom-grid: rgba(82, 82, 91, 0.16); --geom-axis: #52525b; --geom-accent: #b07f10; --geom-accent-bg: rgba(176, 127, 16, 0.14); --geom-assert: #15803d; --geom-assert-bg: rgba(21, 128, 61, 0.12); --geom-coincide: #0284c7; --geom-rose: #be123c; --geom-panel-stroke: rgba(82, 82, 91, 0.24); --geom-point-stroke: #ffffff }
             svg[data-svg-scope="s-2277d405"] .title { fill: var(--geom-fg); font-size: 14px; font-weight: 700 }
             svg[data-svg-scope="s-2277d405"] .subtitle { fill: var(--geom-muted); font-size: 11px }
@@ -229,7 +229,7 @@
         <h2>Mathematical Formulation<a class="headerlink" href="#mathematical-formulation" title="Link to this heading">¶</a></h2>
         <p>Consider two adjacent cells holding concentrations <span class="math notranslate nohighlight">\((X_1, Y_1)\)</span> and <span class="math notranslate nohighlight">\((X_2, Y_2)\)</span>
         of two interacting chemical substances—an activator <span class="math notranslate nohighlight">\(X\)</span> and an inhibitor <span class="math notranslate nohighlight">\(Y\)</span>
-        (<a class="term-ref glossary-term" id="occ-term-morphogen-1" href="../../glossary.html#term-morphogen" data-term="morphogen" title="Glossary: The exact threshold ratio r_c = (\nu / \mu)_c of inhibitor-to-activator diffusion rates above which a homogeneously stable two-morphogen…">Morphogen</a>)—near a spatially uniform equilibrium <span class="math notranslate nohighlight">\((X^*, Y^*)\)</span>. Writing
+        (<a class="term-ref glossary-term" id="occ-term-morphogen-1" href="../../glossary.html#term-Morphogen" data-term="morphogen" title="Glossary: The exact threshold ratio r_c = (\nu / \mu)_c of inhibitor-to-activator diffusion rates above which a homogeneously stable two-morphogen…">Morphogen</a>)—near a spatially uniform equilibrium <span class="math notranslate nohighlight">\((X^*, Y^*)\)</span>. Writing
         <span class="math notranslate nohighlight">\(x_i = X_i - X^*\)</span> and <span class="math notranslate nohighlight">\(y_i = Y_i - Y^*\)</span>, linearization yields the coupled
         reaction-diffusion system with intercellular diffusion rates <span class="math notranslate nohighlight">\(\mu, \nu &gt; 0\)</span>:</p>
         <div class="math notranslate nohighlight">
@@ -264,7 +264,7 @@
         <div class="math notranslate nohighlight">
         \[\det M(U) = \mu\nu U^2 - (a\nu + d\mu) U + \det J_0.\]</div>
         <p>Minimizing this upward-opening quadratic over <span class="math notranslate nohighlight">\(U &gt; 0\)</span> gives the exact tangency
-        condition for the <a class="term-ref glossary-term" id="occ-term-critical-diffusion-ratio-1" href="../../glossary.html#term-critical-diffusion-ratio" data-term="critical-diffusion-ratio" title="Glossary: The exact threshold ratio r_c = (\nu / \mu)_c of inhibitor-to-activator diffusion rates above which a homogeneously stable two-morphogen…">Critical Diffusion Ratio</a> <span class="math notranslate nohighlight">\(r_c = (\nu/\mu)_c\)</span>:</p>
+        condition for the <a class="term-ref glossary-term" id="occ-term-critical-diffusion-ratio-1" href="../../glossary.html#term-Critical-Diffusion-Ratio" data-term="critical-diffusion-ratio" title="Glossary: The exact threshold ratio r_c = (\nu / \mu)_c of inhibitor-to-activator diffusion rates above which a homogeneously stable two-morphogen…">Critical Diffusion Ratio</a> <span class="math notranslate nohighlight">\(r_c = (\nu/\mu)_c\)</span>:</p>
         <div class="math notranslate nohighlight">
         \[(a r_c + d)^2 = 4 r_c \det J_0, \qquad a r_c + d &gt; 0.\]</div>
         <p>For <a class="reference internal" href="../../persons.html#person-turing"><span class="std std-ref">Alan Mathison Turing</span></a>’s canonical § 4 parameters <span class="math notranslate nohighlight">\(a = 5, b = -6, c = 6, d = -7\)</span>:</p>
@@ -329,7 +329,7 @@
         <td><p><span class="math notranslate nohighlight">\(\begin{pmatrix} 4 &amp; -6 \\ 6 &amp; -16 \end{pmatrix}\)</span></p></td>
         </tr>
         <tr class="row-even"><td><p>Coupled spectrum <span class="math notranslate nohighlight">\((\lambda_+, \lambda_-)\)</span></p></td>
-        <td><p><span class="math notranslate nohighlight">\((+2,\; -14)\)</span> (<a class="term-ref glossary-term" id="occ-term-diffusion-driven-instability-1" href="../../glossary.html#term-diffusion-driven-instability" data-term="diffusion-driven-instability" title="Glossary: The exact threshold ratio r_c = (\nu / \mu)_c of inhibitor-to-activator diffusion rates above which a homogeneously stable two-morphogen…">Diffusion-Driven Instability</a>)</p></td>
+        <td><p><span class="math notranslate nohighlight">\((+2,\; -14)\)</span> (<a class="term-ref glossary-term" id="occ-term-diffusion-driven-instability-1" href="../../glossary.html#term-Diffusion-Driven-Instability" data-term="diffusion-driven-instability" title="Glossary: The exact threshold ratio r_c = (\nu / \mu)_c of inhibitor-to-activator diffusion rates above which a homogeneously stable two-morphogen…">Diffusion-Driven Instability</a>)</p></td>
         </tr>
         <tr class="row-odd"><td><p>Unstable eigenvector <span class="math notranslate nohighlight">\(\mathbf{v}_+\)</span></p></td>
         <td><p><span class="math notranslate nohighlight">\(\begin{pmatrix} 3 \\ 1 \end{pmatrix}\)</span></p></td>
@@ -464,7 +464,7 @@
   <script src="../../_static/js/geometor-stage.js?v=7baf8423"></script>
   <script src="../../_static/js/geometor_interactive.js?v=171809dd"></script>
   <script src="../../_static/js/margin_notes.js?v=b3cd3304"></script>
-  <script src="../../_static/js/book_outline.js?v=aca1ae7c"></script>
+  <script src="../../_static/js/book_outline.js?v=d1e92592"></script>
   <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
   <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
   <script src="../../_static/js/search_highlight.js"></script>
